@@ -1,0 +1,15 @@
+{
+ "part": "counter",
+ "seconds": 8.1,
+ "passed": true,
+ "checks": [
+  {
+   "test": "counts differing from a k-d tree, fraction",
+   "got": 0.0005652173913043478,
+   "exact": 0.0,
+   "tol": 0.001,
+   "ok": true,
+   "largest_difference": 1.0
+  }
+ ]
+}

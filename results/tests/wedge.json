@@ -1,0 +1,216 @@
+{
+ "part": "wedge",
+ "seconds": 19.1,
+ "passed": true,
+ "checks": [
+  {
+   "test": "inscribed balls leaving the wedge",
+   "got": 0.0,
+   "exact": 0.0,
+   "tol": 0,
+   "ok": true
+  },
+  {
+   "test": "n(r) over exact, r = 20 Mpc (d_L)",
+   "got": 1.001967023899957,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 1376362,
+   "n": 0.00013863444711093728
+  },
+  {
+   "test": "n(r) over exact, r = 30 Mpc (d_L)",
+   "got": 0.9981260293989249,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 1315649,
+   "n": 0.00013831756227161604
+  },
+  {
+   "test": "n(r) over exact, r = 40 Mpc (d_L)",
+   "got": 1.0019040724074502,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 1255893,
+   "n": 0.00013812494166766701
+  },
+  {
+   "test": "n(r) over exact, r = 50 Mpc (d_L)",
+   "got": 1.0010938085654337,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 1197426,
+   "n": 0.00013782276226804955
+  },
+  {
+   "test": "n(r) over exact, r = 60 Mpc (d_L)",
+   "got": 1.0032067460505032,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 1139849,
+   "n": 0.0001372764480428992
+  },
+  {
+   "test": "n(r) over exact, r = 75 Mpc (d_L)",
+   "got": 0.9993143159704526,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 1055493,
+   "n": 0.00013668030572893663
+  },
+  {
+   "test": "n(r) over exact, r = 100 Mpc (d_L)",
+   "got": 1.001852196537103,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 919955,
+   "n": 0.00013563946674094223
+  },
+  {
+   "test": "n(r) over exact, r = 125 Mpc (d_L)",
+   "got": 1.0028681194166666,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 790682,
+   "n": 0.0001342058746733795
+  },
+  {
+   "test": "n(r) over exact, r = 150 Mpc (d_L)",
+   "got": 1.0004323413190856,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 666809,
+   "n": 0.0001324838907498815
+  },
+  {
+   "test": "n(r) over exact, r = 175 Mpc (d_L)",
+   "got": 1.001735992480427,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 549208,
+   "n": 0.00013025952456770603
+  },
+  {
+   "test": "n(r) over exact, r = 200 Mpc (d_L)",
+   "got": 1.0014724440276859,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 436574,
+   "n": 0.00012728653556831642
+  },
+  {
+   "test": "n(r) over exact, r = 225 Mpc (d_L)",
+   "got": 0.9988412436774222,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 332375,
+   "n": 0.00012319218427059279
+  },
+  {
+   "test": "n(r) over exact, r = 250 Mpc (d_L)",
+   "got": 1.0008213923308462,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 242900,
+   "n": 0.0001196428194457349
+  },
+  {
+   "test": "n(r) over exact, r = 275 Mpc (d_L)",
+   "got": 1.0031386858603244,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 168046,
+   "n": 0.00011657075317147583
+  },
+  {
+   "test": "n(r) over exact, r = 300 Mpc (d_L)",
+   "got": 1.001384694792168,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 107674,
+   "n": 0.00011323149386061758
+  },
+  {
+   "test": "n(r) over exact, r = 325 Mpc (d_L)",
+   "got": 1.0004511947832566,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 60965,
+   "n": 0.00011029615674148676
+  },
+  {
+   "test": "n(r) over exact, r = 350 Mpc (d_L)",
+   "got": 1.0012254083639553,
+   "exact": 1.0,
+   "tol": 0.02,
+   "ok": true,
+   "centres": 27414,
+   "n": 0.00010772236056480301
+  },
+  {
+   "test": "gamma J1, comoving-uniform points in d_L",
+   "got": 0.023037159975816006,
+   "exact": 0.0241296733189567,
+   "tol": 0.02,
+   "ok": true
+  },
+  {
+   "test": "gamma J2, comoving-uniform points in d_L",
+   "got": 0.09169719928477664,
+   "exact": 0.09115024143523873,
+   "tol": 0.02,
+   "ok": true
+  },
+  {
+   "test": "gamma J3, comoving-uniform points in d_L",
+   "got": 0.288573263001302,
+   "exact": 0.2883571554823797,
+   "tol": 0.02,
+   "ok": true
+  },
+  {
+   "test": "thinning z 0.4 to 0.6, Om 0.3 for both distances, against phase 1",
+   "got": 0.6107573895573251,
+   "exact": 0.6107573895573248,
+   "tol": 0.0005,
+   "ok": true
+  },
+  {
+   "test": "thinning z 0.4 to 0.6, comoving Om 0.3152 as in the mocks",
+   "got": 0.6064857206273879,
+   "exact": 0.6064857363711438,
+   "tol": 0.0005,
+   "ok": true
+  },
+  {
+   "test": "thinning z 0.4 to 0.8, Om 0.3 for both distances, against phase 1",
+   "got": 0.3964142263753029,
+   "exact": 0.39641422637530294,
+   "tol": 0.0005,
+   "ok": true
+  },
+  {
+   "test": "thinning z 0.4 to 0.8, comoving Om 0.3152 as in the mocks",
+   "got": 0.39137644011018374,
+   "exact": 0.3913764556421589,
+   "tol": 0.0005,
+   "ok": true
+  }
+ ]
+}

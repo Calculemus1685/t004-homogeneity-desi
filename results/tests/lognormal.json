@@ -1,0 +1,39 @@
+{
+ "part": "lognormal",
+ "seconds": 73.0,
+ "passed": true,
+ "checks": [
+  {
+   "test": "lognormal gamma K1",
+   "got": 0.42989949087635976,
+   "exact": 0.43657653049906137,
+   "tol": 0.05,
+   "ok": true,
+   "stderr": 0.0027410911745903593
+  },
+  {
+   "test": "lognormal gamma K2",
+   "got": 0.14149437240517657,
+   "exact": 0.14417142394186858,
+   "tol": 0.05,
+   "ok": true,
+   "stderr": 0.001742172900628269
+  },
+  {
+   "test": "lognormal gamma K3",
+   "got": 0.049598866506253635,
+   "exact": 0.05219809117835433,
+   "tol": 0.05,
+   "ok": true,
+   "stderr": 0.0016650814283810714
+  },
+  {
+   "test": "lognormal gamma K4",
+   "got": 0.02755804627749296,
+   "exact": 0.02890158217855276,
+   "tol": 0.05,
+   "ok": true,
+   "stderr": 0.0017757176466543434
+  }
+ ]
+}

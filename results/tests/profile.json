@@ -1,0 +1,35 @@
+{
+ "part": "profile",
+ "seconds": 6.1,
+ "passed": true,
+ "checks": [
+  {
+   "test": "r^-0.8 profile gamma K1",
+   "got": 0.7952986182120806,
+   "exact": 0.8,
+   "tol": 0.01,
+   "ok": true
+  },
+  {
+   "test": "r^-0.8 profile gamma K2",
+   "got": 0.7968239510910604,
+   "exact": 0.8,
+   "tol": 0.01,
+   "ok": true
+  },
+  {
+   "test": "r^-0.8 profile gamma K3",
+   "got": 0.799364877570246,
+   "exact": 0.8,
+   "tol": 0.01,
+   "ok": true
+  },
+  {
+   "test": "r^-0.8 profile gamma K4",
+   "got": 0.8019221427556984,
+   "exact": 0.8,
+   "tol": 0.01,
+   "ok": true
+  }
+ ]
+}

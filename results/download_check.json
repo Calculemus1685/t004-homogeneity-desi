@@ -1,0 +1,368 @@
+{
+ "columns_checked": 196,
+ "columns_ok": 196,
+ "files": 16,
+ "data/desi/v1.5/BGS_BRIGHT-21.5_NGC_dat": {
+  "rows": 217614,
+  "z": [
+   0.10005185386012075,
+   0.3999994562252596
+  ],
+  "weight": [
+   0.4843621253967285,
+   0.9991337060928345,
+   26.237024307250977
+  ],
+  "zero_weight": 0
+ },
+ "data/desi/v1.5/LRG_NGC_dat": {
+  "rows": 1476135,
+  "z": [
+   0.4000003418878489,
+   1.0999995514762086
+  ],
+  "weight": [
+   0.5280812382698059,
+   0.9997239708900452,
+   11.6810941696167
+  ],
+  "zero_weight": 0
+ },
+ "data/desi/v1.5/LRG_SGC_dat": {
+  "rows": 662492,
+  "z": [
+   0.4000038261085298,
+   1.0999879460308266
+  ],
+  "weight": [
+   0.5563169121742249,
+   1.008756160736084,
+   10.997379302978516
+  ],
+  "zero_weight": 0
+ },
+ "data/desi/v1.5/BGS_BRIGHT_SGC_dat": {
+  "rows": 1047989,
+  "z": [
+   0.01000978230665265,
+   0.4999969520419755
+  ],
+  "weight": [
+   0.5329861044883728,
+   1.0008935928344727,
+   15.649104118347168
+  ],
+  "zero_weight": 0
+ },
+ "data/desi/v1.5/BGS_BRIGHT-21.5_SGC_dat": {
+  "rows": 82429,
+  "z": [
+   0.10003384382850282,
+   0.3999959161701791
+  ],
+  "weight": [
+   0.45123401284217834,
+   1.003807544708252,
+   11.336536407470703
+  ],
+  "zero_weight": 0
+ },
+ "data/desi/v1.5/BGS_BRIGHT_NGC_dat": {
+  "rows": 2909876,
+  "z": [
+   0.01000122032732104,
+   0.49999738588079246
+  ],
+  "weight": [
+   0.5349532961845398,
+   1.0008890628814697,
+   29.075910568237305
+  ],
+  "zero_weight": 0
+ },
+ "data/desi/v1.5/BGS_BRIGHT_SGC_ran0": {
+  "rows": 5432939,
+  "z": [
+   0.01000122032732104,
+   0.49999738588079246
+  ],
+  "weight": [
+   0.0,
+   0.9304937720298767,
+   24.24224090576172
+  ],
+  "zero_weight": 4
+ },
+ "data/desi/v1.5/LRG_SGC_ran0": {
+  "rows": 4959721,
+  "z": [
+   0.4000010129522464,
+   1.0999971575181264
+  ],
+  "weight": [
+   0.0,
+   0.8739429116249084,
+   13.739498138427734
+  ],
+  "zero_weight": 188
+ },
+ "data/desi/v1.5/BGS_BRIGHT-21.5_SGC_ran0": {
+  "rows": 5432939,
+  "z": [
+   0.10003384382850282,
+   0.3999994562252596
+  ],
+  "weight": [
+   0.0,
+   1.0241925716400146,
+   52.0715446472168
+  ],
+  "zero_weight": 4
+ },
+ "data/desi/v1.5/LRG_NGC_ran0": {
+  "rows": 9389588,
+  "z": [
+   0.4000003418878489,
+   1.0999995514762086
+  ],
+  "weight": [
+   0.0,
+   1.0174801349639893,
+   18.978910446166992
+  ],
+  "zero_weight": 2363
+ },
+ "data/desi/v1.5/BGS_BRIGHT-21.5_NGC_ran0": {
+  "rows": 13248857,
+  "z": [
+   0.10003384382850282,
+   0.3999994562252596
+  ],
+  "weight": [
+   0.0,
+   1.0919491052627563,
+   51.90433120727539
+  ],
+  "zero_weight": 54
+ },
+ "data/desi/v1.5/BGS_BRIGHT_NGC_ran0": {
+  "rows": 13248857,
+  "z": [
+   0.01000122032732104,
+   0.49999738588079246
+  ],
+  "weight": [
+   0.0,
+   1.0241950750350952,
+   47.501312255859375
+  ],
+  "zero_weight": 54
+ },
+ "BGS": {
+  "MSC_BGS_NGC_data_weighted.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# rand_density=10.9821290687272377 tracer=BGS skyarea=NGC mock=data weighted=1 n_data=217614 n_random=2176140",
+   "N_at_100": 1.0221046309013868
+  },
+  "MSC_BGS_SGC_data_weighted.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# rand_density=10.2732640237905564 tracer=BGS skyarea=SGC mock=data weighted=1 n_data=82429 n_random=824290",
+   "N_at_100": 1.0237556215455086
+  },
+  "n_mock_tables": 2050
+ },
+ "LRG1": {
+  "MSC_LRG1_SGC_data_weighted.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# rand_density=8.8304587411351161 tracer=LRG1 skyarea=SGC mock=data weighted=1 n_data=160150 n_random=1601500",
+   "N_at_100": 1.0193825589876908
+  },
+  "MSC_LRG1_NGC_data_weighted.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# rand_density=10.1269798085298639 tracer=LRG1 skyarea=NGC mock=data weighted=1 n_data=346761 n_random=3467610",
+   "N_at_100": 1.019429356180989
+  },
+  "n_mock_tables": 2050
+ },
+ "LRG2": {
+  "MSC_LRG2_SGC_data_weighted.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# rand_density=8.6429710745375061 tracer=LRG2 skyarea=SGC mock=data weighted=1 n_data=237939 n_random=2379390",
+   "N_at_100": 1.0234385865362228
+  },
+  "MSC_LRG2_NGC_data_weighted.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# rand_density=10.2163914901029802 tracer=LRG2 skyarea=NGC mock=data weighted=1 n_data=533955 n_random=5339550",
+   "N_at_100": 1.0218851710093586
+  },
+  "n_mock_tables": 2050
+ },
+ "LRG3": {
+  "MSC_LRG3_SGC_data_weighted.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# rand_density=8.6171243264730872 tracer=LRG3 skyarea=SGC mock=data weighted=1 n_data=264403 n_random=2644030",
+   "N_at_100": 1.0236813069504993
+  },
+  "MSC_LRG3_NGC_data_weighted.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# rand_density=10.2194245945393885 tracer=LRG3 skyarea=NGC mock=data weighted=1 n_data=595419 n_random=5954190",
+   "N_at_100": 1.0214031990439572
+  },
+  "n_mock_tables": 2050
+ },
+ "toy_models": {
+  "MSC_fractal_000.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=1000000 distribution=fractal n_rand_multiple=10",
+   "N_at_100": 1.1921233647644036
+  },
+  "MSC_fractal_200.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=1000000 distribution=fractal n_rand_multiple=10",
+   "N_at_100": 1.1685618644539404
+  },
+  "MSC_uniform_000.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=1000000 distribution=uniform n_rand_multiple=10",
+   "N_at_100": 1.002341886877456
+  },
+  "MSC_uniform_zmatch_000.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=1000000 distribution=uniform n_rand_multiple=10",
+   "N_at_100": 1.9149109381552856
+  },
+  "MSC_uniform_zmatch_200.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=1000000 distribution=uniform n_rand_multiple=10",
+   "N_at_100": 1.00247450358375
+  },
+  "MSC_uniform_200.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=1000000 distribution=uniform n_rand_multiple=10",
+   "N_at_100": 1.0026508869416453
+  },
+  "MSC_void_200.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=1000000 distribution=void n_rand_multiple=10",
+   "N_at_100": 1.4849758159982374
+  },
+  "MSC_void_000.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=1000000 distribution=void n_rand_multiple=10",
+   "N_at_100": 1.2521601160412377
+  },
+  "MSC_gaussian_000.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=963449 distribution=gaussian n_rand_multiple=10",
+   "N_at_100": 1.787267754252157
+  },
+  "MSC_void_zmatch_000.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=1000000 distribution=void n_rand_multiple=10",
+   "N_at_100": 1.9145049196010826
+  },
+  "MSC_void_zmatch_200.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=1000000 distribution=void n_rand_multiple=10",
+   "N_at_100": 1.3377136397853684
+  },
+  "MSC_gaussian_200.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=963449 distribution=gaussian n_rand_multiple=10",
+   "N_at_100": 1.587401545642787
+  },
+  "MSC_fractal_zmatch_000.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=1000000 distribution=fractal n_rand_multiple=10",
+   "N_at_100": 2.275445677596324
+  },
+  "MSC_gaussian_zmatch_000.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=963449 distribution=gaussian n_rand_multiple=10",
+   "N_at_100": 1.913045596761065
+  },
+  "MSC_gaussian_zmatch_200.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=963449 distribution=gaussian n_rand_multiple=10",
+   "N_at_100": 1.431352921287397
+  },
+  "MSC_fractal_zmatch_200.txt": {
+   "shape": [
+    460,
+    3
+   ],
+   "header": "# box_size=2000.0 n_particles=1000000 distribution=fractal n_rand_multiple=10",
+   "N_at_100": 1.1699074483237097
+  },
+  "n_mock_tables": 0
+ }
+}

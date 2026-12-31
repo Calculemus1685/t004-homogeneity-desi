@@ -1,0 +1,156 @@
+[
+ {
+  "url": "https://arxiv.org/pdf/2511.21585",
+  "file": "literature/slb/2511.21585.pdf",
+  "bytes": 10267870,
+  "sha256": "ad1cc0f8cbdff8feab89dd4f5f4dce1800e3e2144eea59d2e1be48374afa19f7",
+  "retrieved": "2026-12-28T09:29:09Z"
+ },
+ {
+  "url": "https://arxiv.org/e-print/2511.21585",
+  "file": "literature/slb/2511.21585.src",
+  "bytes": 9753319,
+  "sha256": "f925bc90a15ec8e1d2085a4febdb96d50bbf97cf36f786fa6539ce6d79a49d30",
+  "retrieved": "2026-12-28T09:29:19Z"
+ },
+ {
+  "url": "https://arxiv.org/abs/2511.21585",
+  "file": "literature/slb/2511.21585.abs.html",
+  "bytes": 45276,
+  "sha256": "330f74ca9285892045ae6d863a23fa44b06f607478fb6bba012b020ab1067596",
+  "retrieved": "2026-12-28T09:29:22Z"
+ },
+ {
+  "url": "https://arxiv.org/pdf/2511.21585v1",
+  "file": "literature/slb/v1.pdf",
+  "bytes": 8563101,
+  "sha256": "f0815eb3c02d75b66a1c0306d2f564df5a2c274d6dd99d0a5c62d41dcf61ad14",
+  "retrieved": "2026-12-28T09:31:00Z"
+ },
+ {
+  "url": "https://arxiv.org/pdf/2610.38083",
+  "file": "literature/desi/2610.38083.pdf",
+  "bytes": 7040663,
+  "sha256": "eb1a5c9acf4a21f269d5cda7b7b98792927428c7dd7bd7cd603cb9b163153936",
+  "retrieved": "2026-12-28T09:29:26Z"
+ },
+ {
+  "url": "https://arxiv.org/e-print/2610.38083",
+  "file": "literature/desi/2610.38083.src",
+  "bytes": 7773517,
+  "sha256": "caeec31d05a44b3a18af2f4879f7650a18284ae8a25ff35fd30050e7a4023eb1",
+  "retrieved": "2026-12-28T09:29:35Z"
+ },
+ {
+  "url": "https://arxiv.org/abs/2610.38083",
+  "file": "literature/desi/2610.38083.abs.html",
+  "bytes": 53872,
+  "sha256": "e66f175d2810646edf2622267901045f7d3a49716e352e1f293e5f1015b00a46",
+  "retrieved": "2026-12-28T09:29:38Z"
+ },
+ {
+  "url": "https://zenodo.org/api/records/23027000",
+  "file": "literature/zenodo/record.json",
+  "bytes": 5155,
+  "sha256": "c3da0e06a5b81f2a5d2e00b3439b681bdd1b0448f274e7c2409055e5bab6ae8d",
+  "retrieved": "2026-12-28T09:29:49Z"
+ },
+ {
+  "url": "https://api.github.com/repos/cullanhowlett/homogeneity",
+  "file": "literature/code_ch/repo.json",
+  "bytes": 5998,
+  "sha256": "47d132c71e704f097ebc16b1fd34dc6e3a70491f4cf13cb9e888e53972e1fc88",
+  "retrieved": "2026-12-28T09:30:07Z"
+ },
+ {
+  "url": "https://api.github.com/repos/cullanhowlett/homogeneity/tarball",
+  "file": "literature/code_ch/homog.tar.gz",
+  "bytes": 420771,
+  "sha256": "90d17a66c163f88cec964caa82c2224e88db9303522be241a1df09f901e39a6d",
+  "retrieved": "2026-12-28T09:30:08Z"
+ },
+ {
+  "url": "https://data.desi.lbl.gov/doc/access/",
+  "file": "literature/desi_doc_access.html",
+  "bytes": 33044,
+  "sha256": "ef83aa7162c781661c6dc4edb6b47d0e5f871f72ad020989dfeae9a19650875d",
+  "retrieved": "2026-12-28T09:31:10Z"
+ },
+ {
+  "url": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.2/dr1_survey_catalogs_dr1_LSS_iron_LSScats_v1.2.sha256sum",
+  "file": "data/checksums/dr1_survey_catalogs_dr1_LSS_iron_LSScats_v1.2.sha256sum",
+  "bytes": 57499,
+  "sha256": "2e9d6c0e1c14236f82095b35901942905f476861b6fa7dc8f3ea88b12a4faefb",
+  "retrieved": "2026-12-28T09:30:47Z"
+ },
+ {
+  "url": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/dr1_survey_catalogs_dr1_LSS_iron_LSScats_v1.5.sha256sum",
+  "file": "data/checksums/dr1_survey_catalogs_dr1_LSS_iron_LSScats_v1.5.sha256sum",
+  "bytes": 56317,
+  "sha256": "7ca54da2370849ee92f20a8b7eb993b8d612f9d51658832e3f5d718735e01539",
+  "retrieved": "2026-12-28T09:30:49Z"
+ },
+ {
+  "url": "https://arxiv.org/e-print/astro-ph/9709112",
+  "file": "literature/eh98/e_print",
+  "bytes": 149324,
+  "sha256": "f7a8cff5d1ea6db60b197cd68a7640ce9d477d6d04b9272f09a4af7d32681afb",
+  "retrieved": "2026-12-28T09:43:23Z"
+ },
+ {
+  "url": "https://arxiv.org/abs/astro-ph/9709112",
+  "file": "literature/eh98/abs",
+  "bytes": 42259,
+  "sha256": "5d1e70fb52e5dccde39cb0d54fae936e1e8827d9461a6f242834984c41e9ef37",
+  "retrieved": "2026-12-28T09:43:23Z"
+ },
+ {
+  "url": "https://export.arxiv.org/e-print/2208.08515",
+  "file": "literature/lrg_selection/src.tar.gz",
+  "bytes": 11344571,
+  "sha256": "9a0935b1dffe02c38ccc98d952dbedff6d696fa64a03e2fb28a09c5a070dd13a",
+  "retrieved": "2026-12-28T13:52:04Z"
+ },
+ {
+  "url": "https://arxiv.org/pdf/2607.01172",
+  "file": "literature/p2607/2607.01172.pdf",
+  "bytes": 1630891,
+  "sha256": "8830a34ab3bf5f2a2b2231943580f784e21bbcf3221dea70ee380202c1f9d571",
+  "retrieved": "2026-12-29T15:42:01Z"
+ },
+ {
+  "url": "https://arxiv.org/abs/2607.01172",
+  "file": "literature/p2607/abs.html",
+  "bytes": 40867,
+  "sha256": "e79f7f62f9d3688c46116fd008641b8920df1accac5d59abe9cdf5b51a747a6b",
+  "retrieved": "2026-12-29T15:42:44Z"
+ },
+ {
+  "url": "https://arxiv.org/pdf/2603.29912",
+  "file": "literature/p2603/2603.29912.pdf",
+  "bytes": 5066462,
+  "sha256": "75ea941d54e24f50beef9e17ff2f745b8ba3010dcf05d510112bd6790570f2f8",
+  "retrieved": "2026-12-29T15:42:07Z"
+ },
+ {
+  "url": "https://arxiv.org/abs/2511.21585",
+  "file": "literature/slb/abs_now.html",
+  "bytes": 45276,
+  "sha256": "330f74ca9285892045ae6d863a23fa44b06f607478fb6bba012b020ab1067596",
+  "retrieved": "2026-12-29T15:42:44Z"
+ },
+ {
+  "url": "https://api.crossref.org/works/10.1038/s41586-026-10702-5",
+  "file": "literature/nature/crossref.json",
+  "bytes": 27253,
+  "sha256": "e7eedd2fd7042a4946363048a72bab8592146257a00c0e68c29c00630fc11aa2",
+  "retrieved": "2026-12-29T15:42:44Z"
+ },
+ {
+  "url": "https://api.crossref.org/works/10.1051/0004-6361/202558271",
+  "file": "literature/slb_aa/crossref.json",
+  "bytes": 13863,
+  "sha256": "436c5e890f62bb09303c330c0722c07d47105ad0369cc063961432de29b5cfa7",
+  "retrieved": "2026-12-29T15:42:44Z"
+ }
+]

@@ -1,0 +1,55 @@
+{
+ "part": "fractal_free",
+ "seconds": 67.0,
+ "passed": true,
+ "checks": [
+  {
+   "test": "fractal_free gamma K1, pooled",
+   "got": 0.7660688552971329,
+   "exact": 0.7873073781262538,
+   "tol": 0.05,
+   "ok": true,
+   "median": 0.803853241783336,
+   "cubes": 48,
+   "scatter": 0.20707559059048591,
+   "exact_is": "two-point",
+   "unconditioned": 0.7873073781262538
+  },
+  {
+   "test": "fractal_free gamma K2, pooled",
+   "got": 0.7716516843522069,
+   "exact": 0.7951906581722069,
+   "tol": 0.05,
+   "ok": true,
+   "median": 0.8534715039081867,
+   "cubes": 48,
+   "scatter": 0.2718325867496565,
+   "exact_is": "two-point",
+   "unconditioned": 0.7951906581722069
+  },
+  {
+   "test": "fractal_free gamma K3, pooled",
+   "got": 0.7770032599739373,
+   "exact": 0.7952209907164568,
+   "tol": 0.05,
+   "ok": true,
+   "median": 0.8706137063899599,
+   "cubes": 48,
+   "scatter": 0.26604023450211967,
+   "exact_is": "two-point",
+   "unconditioned": 0.7952209907164568
+  },
+  {
+   "test": "fractal_free gamma K4, pooled",
+   "got": 0.795718540501456,
+   "exact": 0.7942318301345772,
+   "tol": 0.05,
+   "ok": true,
+   "median": 0.922173473745181,
+   "cubes": 48,
+   "scatter": 0.34392616158003575,
+   "exact_is": "two-point",
+   "unconditioned": 0.7942318301345772
+  }
+ ]
+}

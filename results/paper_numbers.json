@@ -1,0 +1,1556 @@
+{
+ "cutoff_LRG_dL": {
+  "printed": "402.3",
+  "value": 402.2704215786188,
+  "source": "R[\"geometry_check\"][\"cutoff\"][\"LRG\"][\"dL_Mpc\"]",
+  "ok": true
+ },
+ "cutoff_LRG_com_h": {
+  "printed": "156.4",
+  "value": 156.43849728057396,
+  "source": "R[\"geometry_check\"][\"cutoff\"][\"LRG\"][\"dC_Mpc\"]*.7",
+  "ok": true
+ },
+ "cutoff_VL5_dL": {
+  "printed": "117.0",
+  "value": 117.04614105241066,
+  "source": "R[\"geometry_check\"][\"cutoff\"][\"VL5\"][\"dL_Mpc\"]",
+  "ok": true
+ },
+ "VL5_total_found": {
+  "printed": "845585",
+  "value": 845585.0,
+  "source": "R[\"sample_identification3\"][\"v1.2 dL Mpc VL5\"][\"found\"][0]",
+  "ok": true
+ },
+ "half_R25": {
+  "printed": "206391",
+  "value": 206391.0,
+  "source": "R[\"lrg_half\"][\"found\"][\"v1.2 even rows\"][0]",
+  "ok": true
+ },
+ "half_R3": {
+  "printed": "61217",
+  "value": 61217.0,
+  "source": "R[\"lrg_half\"][\"found\"][\"v1.2 even rows\"][1]",
+  "ok": true
+ },
+ "half_R7": {
+  "printed": "19722",
+  "value": 19722.0,
+  "source": "R[\"lrg_half\"][\"found\"][\"v1.2 even rows\"][2]",
+  "ok": true
+ },
+ "S_even_small": {
+  "printed": "0.896",
+  "value": 0.8957021167327913,
+  "source": "R[\"data_slb\"][\"LRG\"][\"even\"][\"slope\"][\"small\"]",
+  "ok": true
+ },
+ "S_even_J1": {
+  "printed": "0.490",
+  "value": 0.4902500296082033,
+  "source": "R[\"data_slb\"][\"LRG\"][\"even\"][\"slope\"][\"J1\"]",
+  "ok": true
+ },
+ "S_even_J2": {
+  "printed": "0.267",
+  "value": 0.2668888426520615,
+  "source": "R[\"data_slb\"][\"LRG\"][\"even\"][\"slope\"][\"J2\"]",
+  "ok": true
+ },
+ "S_even_J3": {
+  "printed": "0.405",
+  "value": 0.4053009644314789,
+  "source": "R[\"data_slb\"][\"LRG\"][\"even\"][\"slope\"][\"J3\"]",
+  "ok": true
+ },
+ "S_even_wide": {
+  "printed": "0.326",
+  "value": 0.3264798420902642,
+  "source": "R[\"data_slb\"][\"LRG\"][\"even\"][\"slope\"][\"wide\"]",
+  "ok": true
+ },
+ "S_N": {
+  "printed": "122165",
+  "value": 122165.0,
+  "source": "R[\"data_slb\"][\"LRG\"][\"even\"][\"N\"]",
+  "ok": true
+ },
+ "S_max_dev_20_300": {
+  "printed": "0.017",
+  "value": 0.01662795329661204,
+  "source": "max(abs(a/b-1) for r, a, b in zip(R[\"data_slb\"][\"LRG\"][\"r\"], R[\"data_slb\"][\"LRG\"][\"even\"][\"n\"], R[\"data_slb\"][\"LRG\"][\"fig_n\"]) if 20 <= r <= 300)",
+  "ok": true
+ },
+ "H_dev_LRG2": {
+  "printed": "0.0017",
+  "value": 0.001720909164977913,
+  "source": "HW(\"LRG2_NGC\")[\"max_abs_diff_40_160\"]",
+  "ok": true
+ },
+ "H_dev_BGS": {
+  "printed": "0.0018",
+  "value": 0.0017765639793545507,
+  "source": "HW(\"BGS_NGC\")[\"max_abs_diff_40_160\"]",
+  "ok": true
+ },
+ "H_dev_LRG3N": {
+  "printed": "0.0037",
+  "value": 0.0036706125503347398,
+  "source": "HW(\"LRG3_NGC\")[\"max_abs_diff_40_160\"]",
+  "ok": true
+ },
+ "H_dev_LRG3S": {
+  "printed": "0.0039",
+  "value": 0.0039417190522634815,
+  "source": "HW(\"LRG3_SGC\")[\"max_abs_diff_40_160\"]",
+  "ok": true
+ },
+ "RH_BGS_NGC": {
+  "printed": "133.0",
+  "value": 133.0032899666813,
+  "source": "R[\"data_howlett_fit\"][\"BGS_NGC\"][\"R_H\"]",
+  "ok": true
+ },
+ "RH_BGS_SGC": {
+  "printed": "129.4",
+  "value": 129.3516788947275,
+  "source": "R[\"data_howlett_fit\"][\"BGS_SGC\"][\"R_H\"]",
+  "ok": true
+ },
+ "RH_LRG1_NGC": {
+  "printed": "130.0",
+  "value": 129.98123785059443,
+  "source": "R[\"data_howlett_fit\"][\"LRG1_NGC\"][\"R_H\"]",
+  "ok": true
+ },
+ "RH_LRG1_SGC": {
+  "printed": "136.9",
+  "value": 136.9360460527379,
+  "source": "R[\"data_howlett_fit\"][\"LRG1_SGC\"][\"R_H\"]",
+  "ok": true
+ },
+ "RH_LRG2_NGC": {
+  "printed": "132.8",
+  "value": 132.78867427212086,
+  "source": "R[\"data_howlett_fit\"][\"LRG2_NGC\"][\"R_H\"]",
+  "ok": true
+ },
+ "RH_LRG2_SGC": {
+  "printed": "142.4",
+  "value": 142.36189070839905,
+  "source": "R[\"data_howlett_fit\"][\"LRG2_SGC\"][\"R_H\"]",
+  "ok": true
+ },
+ "RH_LRG3_NGC": {
+  "printed": "132.9",
+  "value": 132.9495447055217,
+  "source": "R[\"data_howlett_fit\"][\"LRG3_NGC\"][\"R_H\"]",
+  "ok": true
+ },
+ "RH_LRG3_SGC": {
+  "printed": "132.3",
+  "value": 132.34369028624988,
+  "source": "R[\"data_howlett_fit\"][\"LRG3_SGC\"][\"R_H\"]",
+  "ok": true
+ },
+ "RH_BGS_seed2": {
+  "printed": "135.1",
+  "value": 135.13072201974435,
+  "source": "R[\"data_howlett_fit\"][\"BGS_NGC_seed2\"][\"R_H\"]",
+  "ok": true
+ },
+ "a_S_J2": {
+  "printed": "0.085",
+  "value": 0.08490742054132994,
+  "source": "rec(\"LRG_NGC\", \"a\", \"S\", \"J2\")",
+  "ok": true
+ },
+ "a_S_J3": {
+  "printed": "0.323",
+  "value": 0.3229866495136795,
+  "source": "rec(\"LRG_NGC\", \"a\", \"S\", \"J3\")",
+  "ok": true
+ },
+ "b_S_J2": {
+  "printed": "0.274",
+  "value": 0.2741596457038863,
+  "source": "rec(\"LRG_NGC\", \"b\", \"S\", \"J2\")",
+  "ok": true
+ },
+ "b_S_J3": {
+  "printed": "0.379",
+  "value": 0.3794508042211655,
+  "source": "rec(\"LRG_NGC\", \"b\", \"S\", \"J3\")",
+  "ok": true
+ },
+ "c_H_K3_LRG1": {
+  "printed": "0.805",
+  "value": 0.8054240227034731,
+  "source": "rec(\"LRG_NGC\", \"c\", \"Hs_LRG1\", \"K3\")",
+  "ok": true
+ },
+ "c_H_K3_LRG2": {
+  "printed": "0.797",
+  "value": 0.7965741305676086,
+  "source": "rec(\"LRG_NGC\", \"c\", \"Hs_LRG2\", \"K3\")",
+  "ok": true
+ },
+ "a_H_K1_centre": {
+  "printed": "0.157",
+  "value": 0.15654780620916559,
+  "source": "rec(\"LRG_NGC\", \"a\", \"Hs_LRG1\", \"K1\")",
+  "ok": true
+ },
+ "RH_mock_LRG1": {
+  "printed": "134.0",
+  "value": 134.01517475927648,
+  "source": "cross(\"LRG_NGC\", \"b\", \"Hs_LRG1\", \"median\")",
+  "ok": true
+ },
+ "RH_mock_LRG2": {
+  "printed": "134.5",
+  "value": 134.45359876914432,
+  "source": "cross(\"LRG_NGC\", \"b\", \"Hs_LRG2\", \"median\")",
+  "ok": true
+ },
+ "RH_mock_BGS": {
+  "printed": "136.2",
+  "value": 136.22678688685954,
+  "source": "cross(\"BGS215_NGC\", \"b\", \"Hs_BGS\", \"median\")",
+  "ok": true
+ },
+ "fractal_called_hom_LRG1": {
+  "printed": "0.01",
+  "value": 0.01020408163265306,
+  "source": "cross(\"LRG_NGC\", \"c\", \"Hs_LRG1\", \"fraction_below_160\")",
+  "ok": true
+ },
+ "fractal_called_hom_LRG2": {
+  "printed": "0.00",
+  "value": 0.0,
+  "source": "cross(\"LRG_NGC\", \"c\", \"Hs_LRG2\", \"fraction_below_160\")",
+  "ok": true
+ },
+ "H2_fractal_half": {
+  "printed": "0.905",
+  "value": 0.9047619047619048,
+  "source": "R[\"h2_fractal_side\"][\"counts\"][\"c_FRs\"][\"fraction\"]",
+  "ok": true
+ },
+ "H2_fractal_n": {
+  "printed": "84",
+  "value": 84.0,
+  "source": "R[\"h2_fractal_side\"][\"counts\"][\"c_FRs\"][\"n\"]",
+  "ok": true
+ },
+ "H2_fractal_ok": {
+  "printed": "76",
+  "value": 76.0,
+  "source": "R[\"h2_fractal_side\"][\"counts\"][\"c_FRs\"][\"at_least_0_4\"]",
+  "ok": true
+ },
+ "fractals_H_above_04": {
+  "printed": "198",
+  "value": 198.0,
+  "source": "R[\"h2_fractal_side\"][\"counts\"][\"c_Hs_LRG1\"][\"at_least_0_4\"]+R[\"h2_fractal_side\"][\"counts\"][\"c_Hs_LRG2\"][\"at_least_0_4\"]",
+  "ok": true
+ },
+ "S_J3": {
+  "printed": "0.413",
+  "value": 0.4133232437171098,
+  "source": "data(\"LRG_NGC\", \"J3\", \"dl/full/V\")",
+  "ok": true
+ },
+ "S_J2": {
+  "printed": "0.274",
+  "value": 0.2737775157049958,
+  "source": "data(\"LRG_NGC\", \"J2\", \"dl/full/V\")",
+  "ok": true
+ },
+ "S_J3_err": {
+  "printed": "0.027",
+  "value": 0.026937403891548757,
+  "source": "jk(\"LRG_NGC\", \"J3\", \"dl/full/V\")",
+  "ok": true
+ },
+ "S_J3_a": {
+  "printed": "0.321",
+  "value": 0.32097893953323364,
+  "source": "mock(\"LRG_NGC\", \"J3\", \"dl/full/V\", \"a\")",
+  "ok": true
+ },
+ "S_J3_b": {
+  "printed": "0.376",
+  "value": 0.37576112151145935,
+  "source": "mock(\"LRG_NGC\", \"J3\", \"dl/full/V\", \"b\")",
+  "ok": true
+ },
+ "S_J3_b_lo": {
+  "printed": "0.314",
+  "value": 0.31396106332540513,
+  "source": "mock(\"LRG_NGC\", \"J3\", \"dl/full/V\", \"b\", 0)",
+  "ok": true
+ },
+ "S_J3_b_hi": {
+  "printed": "0.446",
+  "value": 0.44609018266201017,
+  "source": "mock(\"LRG_NGC\", \"J3\", \"dl/full/V\", \"b\", 2)",
+  "ok": true
+ },
+ "Scom_J3": {
+  "printed": "0.087",
+  "value": 0.08721423039854562,
+  "source": "data(\"LRG_NGC\", \"J3\", \"com/full/V\")",
+  "ok": true
+ },
+ "Scom_J3_b_hi": {
+  "printed": "0.088",
+  "value": 0.08828897960484026,
+  "source": "mock(\"LRG_NGC\", \"J3\", \"com/full/V\", \"b\", 2)",
+  "ok": true
+ },
+ "Scom_J2": {
+  "printed": "0.181",
+  "value": 0.18114715242712326,
+  "source": "data(\"LRG_NGC\", \"J2\", \"com/full/V\")",
+  "ok": true
+ },
+ "S_nz_J3": {
+  "printed": "0.073",
+  "value": 0.07277140763404759,
+  "source": "data(\"LRG_NGC\", \"J3\", \"dl/full/nz\")",
+  "ok": true
+ },
+ "S_uCOM_J3": {
+  "printed": "0.106",
+  "value": 0.105748580817384,
+  "source": "data(\"LRG_NGC\", \"J3\", \"dl/full/uCOM\")",
+  "ok": true
+ },
+ "S_any_J3": {
+  "printed": "0.303",
+  "value": 0.3030076454575879,
+  "source": "data(\"LRG_NGC\", \"J3\", \"dl/any/V\")",
+  "ok": true
+ },
+ "H_J3": {
+  "printed": "0.068",
+  "value": 0.06821268259654859,
+  "source": "data(\"LRG_NGC\", \"J3\", H0)",
+  "ok": true
+ },
+ "H_J2": {
+  "printed": "0.207",
+  "value": 0.2074094233097877,
+  "source": "data(\"LRG_NGC\", \"J2\", H0)",
+  "ok": true
+ },
+ "H_J3_b": {
+  "printed": "0.065",
+  "value": 0.06544989347457886,
+  "source": "mock(\"LRG_NGC\", \"J3\", H0, \"b\")",
+  "ok": true
+ },
+ "S_fixed_J3": {
+  "printed": "0.086",
+  "value": 0.08575779959110223,
+  "source": "R[\"fixed_centres\"][\"data\"][\"fixed\"][\"gamma\"][\"J3\"]",
+  "ok": true
+ },
+ "S_fixed_J2": {
+  "printed": "0.182",
+  "value": 0.18158890718216317,
+  "source": "R[\"fixed_centres\"][\"data\"][\"fixed\"][\"gamma\"][\"J2\"]",
+  "ok": true
+ },
+ "uni_moving_J3": {
+  "printed": "0.289",
+  "value": 0.28917298870356856,
+  "source": "R[\"fixed_centres\"][\"uniform\"][\"moving\"][\"gamma\"][\"J3\"]",
+  "ok": true
+ },
+ "uni_fixed_J3": {
+  "printed": "0.000",
+  "value": 0.0003275002705927329,
+  "source": "R[\"fixed_centres\"][\"uniform\"][\"fixed\"][\"gamma\"][\"J3\"]",
+  "ok": true
+ },
+ "centres_fixed": {
+  "printed": "17957",
+  "value": 17957.0,
+  "source": "R[\"fixed_centres\"][\"data\"][\"fixed\"][\"centres\"][0]",
+  "ok": true
+ },
+ "zmean_50": {
+  "printed": "0.631",
+  "value": 0.6314438024118939,
+  "source": "R[\"fixed_centres\"][\"data\"][\"moving\"][\"mean_z\"][1]",
+  "ok": true
+ },
+ "zmean_300": {
+  "printed": "0.704",
+  "value": 0.7037082143410877,
+  "source": "R[\"fixed_centres\"][\"data\"][\"moving\"][\"mean_z\"][26]",
+  "ok": true
+ },
+ "LRG_ncom_ratio": {
+  "printed": "1.05",
+  "value": 1.050260905094214,
+  "source": "R[\"radial_density\"][\"LRG\"][\"cap\"][\"last_over_first_com\"]",
+  "ok": true
+ },
+ "LRG_ndl_ratio": {
+  "printed": "0.45",
+  "value": 0.44518426230971536,
+  "source": "R[\"radial_density\"][\"LRG\"][\"cap\"][\"last_over_first_dl\"]",
+  "ok": true
+ },
+ "VL5_ncom_ratio": {
+  "printed": "2.11",
+  "value": 2.1110111776934826,
+  "source": "R[\"radial_density\"][\"VL5\"][\"cap\"][\"last_over_first_com\"]",
+  "ok": true
+ },
+ "VL5_S_J1": {
+  "printed": "0.163",
+  "value": 0.162570966006993,
+  "source": "data(\"VL5_R25\", \"J1\", \"dl/full/V\")",
+  "ok": true
+ },
+ "VL5_S_J1_lo": {
+  "printed": "0.112",
+  "value": 0.11222993154078723,
+  "source": "mock(\"VL5_R25\", \"J1\", \"dl/full/V\", \"b\", 0)",
+  "ok": true
+ },
+ "VL5_S_J1_hi": {
+  "printed": "0.319",
+  "value": 0.319473510235548,
+  "source": "mock(\"VL5_R25\", \"J1\", \"dl/full/V\", \"b\", 2)",
+  "ok": true
+ },
+ "VL5_A": {
+  "printed": "1.19",
+  "value": 1.186596770212437,
+  "source": "R[\"vl5_cap\"][\"amplitude\"][\"A\"]",
+  "ok": true
+ },
+ "H1_J2_explained": {
+  "printed": "1.03",
+  "value": 1.0272452483906764,
+  "source": "X[\"rules\"][\"H1\"][\"parts\"][\"J2\"][\"explained_fraction\"]",
+  "ok": true
+ },
+ "H1_J3_explained": {
+  "printed": "0.94",
+  "value": 0.936218817610983,
+  "source": "X[\"rules\"][\"H1\"][\"parts\"][\"J3\"][\"explained_fraction\"]",
+  "ok": true
+ },
+ "H2_K3": {
+  "printed": "0.074",
+  "value": 0.0737488425997542,
+  "source": "X[\"rules\"][\"H2\"][\"data_K3\"]",
+  "ok": true
+ },
+ "H2_K3_hi": {
+  "printed": "0.081",
+  "value": 0.08089979142920589,
+  "source": "X[\"rules\"][\"H2\"][\"mock_b\"][2]",
+  "ok": true
+ },
+ "I2_combinations": {
+  "printed": "8",
+  "value": 8.0,
+  "source": "X[\"rules\"][\"I2\"][\"combinations_examined\"]",
+  "ok": true
+ },
+ "I2_LRG1_K3": {
+  "printed": "0.060",
+  "value": 0.06021456123771918,
+  "source": "X[\"rules\"][\"I2\"][\"entries\"][0][\"data\"]",
+  "ok": true
+ },
+ "I2_LRG2_K3": {
+  "printed": "0.063",
+  "value": 0.06287430151744039,
+  "source": "X[\"rules\"][\"I2\"][\"entries\"][2][\"data\"]",
+  "ok": true
+ },
+ "I2_BGS_K3": {
+  "printed": "0.061",
+  "value": 0.06137539044156222,
+  "source": "X[\"rules\"][\"I2\"][\"entries\"][4][\"data\"]",
+  "ok": true
+ },
+ "naive_50": {
+  "printed": "4.3",
+  "value": 4.265221143421561,
+  "source": "X[\"calibration\"][\"LRG_NGC_b n(r): scatter over standard error of spheres\"][\"50\"]",
+  "ok": true
+ },
+ "naive_300": {
+  "printed": "15.8",
+  "value": 15.80042797826323,
+  "source": "X[\"calibration\"][\"LRG_NGC_b n(r): scatter over standard error of spheres\"][\"300\"]",
+  "ok": true
+ },
+ "LRG_entries": {
+  "printed": "117",
+  "value": 117.0,
+  "source": "outside(\"LRG_NGC\")[0]",
+  "ok": true
+ },
+ "LRG_entries_outside": {
+  "printed": "22",
+  "value": 22.0,
+  "source": "outside(\"LRG_NGC\")[1]",
+  "ok": true
+ },
+ "BGS_entries_outside": {
+  "printed": "20",
+  "value": 20.0,
+  "source": "outside(\"BGS215_NGC\", (\"J1\",))[1]",
+  "ok": true
+ },
+ "VL5_entries_outside": {
+  "printed": "0",
+  "value": 0.0,
+  "source": "outside(\"VL5_R25\", (\"J1\",))[1]",
+  "ok": true
+ },
+ "recount_S_J3": {
+  "printed": "0.407",
+  "value": 0.40724845822788786,
+  "source": "R[\"recount\"][\"S\"][\"gamma\"][\"J3\"]",
+  "ok": true
+ },
+ "recount_Scom_J3": {
+  "printed": "0.089",
+  "value": 0.08873866887812414,
+  "source": "R[\"recount\"][\"S in comoving distance\"][\"gamma\"][\"C3\"]",
+  "ok": true
+ },
+ "recount_H_J3": {
+  "printed": "0.067",
+  "value": 0.06741252719582361,
+  "source": "R[\"recount\"][\"H\"][\"gamma\"][\"C3\"]",
+  "ok": true
+ },
+ "randoms_S_J2": {
+  "printed": "0.087",
+  "value": 0.08696235564245267,
+  "source": "R[\"s_on_randoms\"][\"gamma\"][\"weighted dl\"][\"J2\"][0]",
+  "ok": true
+ },
+ "randoms_S_J3": {
+  "printed": "0.338",
+  "value": 0.337738348798952,
+  "source": "R[\"s_on_randoms\"][\"gamma\"][\"weighted dl\"][\"J3\"][0]",
+  "ok": true
+ },
+ "randoms_Scom_J3": {
+  "printed": "0.011",
+  "value": 0.010534031939215555,
+  "source": "R[\"s_on_randoms\"][\"gamma\"][\"weighted com\"][\"C3\"][0]",
+  "ok": true
+ },
+ "beyond300": {
+  "printed": "0.378",
+  "value": 0.3777415717529518,
+  "source": "R[\"reach\"][\"beyond_300\"][\"300-360\"][\"data\"]",
+  "ok": true
+ },
+ "beyond300_b": {
+  "printed": "0.427",
+  "value": 0.42680490441610547,
+  "source": "R[\"reach\"][\"beyond_300\"][\"300-360\"][\"b\"][1]",
+  "ok": true
+ },
+ "beyond300_lo": {
+  "printed": "0.272",
+  "value": 0.27247564442931743,
+  "source": "R[\"reach\"][\"beyond_300\"][\"300-360\"][\"b\"][0]",
+  "ok": true
+ },
+ "beyond300_hi": {
+  "printed": "0.557",
+  "value": 0.5567817670596955,
+  "source": "R[\"reach\"][\"beyond_300\"][\"300-360\"][\"b\"][2]",
+  "ok": true
+ },
+ "H1_J3_no_clustering": {
+  "printed": "0.80",
+  "value": 0.796905701832556,
+  "source": "rec(\"LRG_NGC\", \"a\", \"S\", \"J3\")/R[\"data_slb\"][\"LRG\"][\"even\"][\"slope\"][\"J3\"]",
+  "ok": true
+ },
+ "H1_J2_no_clustering": {
+  "printed": "0.32",
+  "value": 0.3181377673851369,
+  "source": "rec(\"LRG_NGC\", \"a\", \"S\", \"J2\")/R[\"data_slb\"][\"LRG\"][\"even\"][\"slope\"][\"J2\"]",
+  "ok": true
+ },
+ "var_combinations": {
+  "printed": "156",
+  "value": 156.0,
+  "source": "R[\"vary\"][\"combinations\"]",
+  "ok": true
+ },
+ "var_outside": {
+  "printed": "18",
+  "value": 18.0,
+  "source": "len(R[\"vary\"][\"outside\"])",
+  "ok": true
+ },
+ "var_family_mocks": {
+  "printed": "0.16",
+  "value": 0.16,
+  "source": "R[\"vary\"][\"family\"][\"mocks_with_as_many\"]",
+  "ok": true
+ },
+ "var_family_median": {
+  "printed": "9",
+  "value": 9.0,
+  "source": "R[\"vary\"][\"family\"][\"mocks_median\"]",
+  "ok": true
+ },
+ "var_largest_excess": {
+  "printed": "0.026",
+  "value": 0.025541993630912974,
+  "source": "R[\"vary\"][\"family\"][\"largest_excess\"]",
+  "ok": true
+ },
+ "z0508_S_J3": {
+  "printed": "0.302",
+  "value": 0.30163119940335464,
+  "source": "var(\"z 0.5-0.8\", \"S\", \"J3\")",
+  "ok": true
+ },
+ "z0508_S_J3_mock": {
+  "printed": "0.277",
+  "value": 0.2774402857041136,
+  "source": "var(\"z 0.5-0.8\", \"S\", \"J3\", \"mocks\")[1]",
+  "ok": true
+ },
+ "z0608_S_J3": {
+  "printed": "0.105",
+  "value": 0.10520725465903003,
+  "source": "var(\"z 0.6-0.8\", \"S\", \"J3\")",
+  "ok": true
+ },
+ "z0608_S_J3_mock": {
+  "printed": "0.111",
+  "value": 0.11063906974300992,
+  "source": "var(\"z 0.6-0.8\", \"S\", \"J3\", \"mocks\")[1]",
+  "ok": true
+ },
+ "z0608_S_J3_lo": {
+  "printed": "0.071",
+  "value": 0.07084276660958674,
+  "source": "var(\"z 0.6-0.8\", \"S\", \"J3\", \"mocks\")[0]",
+  "ok": true
+ },
+ "z0608_S_J3_hi": {
+  "printed": "0.149",
+  "value": 0.14889796510408645,
+  "source": "var(\"z 0.6-0.8\", \"S\", \"J3\", \"mocks\")[2]",
+  "ok": true
+ },
+ "z0407_S_J3": {
+  "printed": "0.439",
+  "value": 0.43897630629107875,
+  "source": "var(\"z 0.4-0.7\", \"S\", \"J3\")",
+  "ok": true
+ },
+ "z0407_S_J3_mock": {
+  "printed": "0.346",
+  "value": 0.3457359946446486,
+  "source": "var(\"z 0.4-0.7\", \"S\", \"J3\", \"mocks\")[1]",
+  "ok": true
+ },
+ "z0407_S_J3_hi": {
+  "printed": "0.421",
+  "value": 0.42132061199676074,
+  "source": "var(\"z 0.4-0.7\", \"S\", \"J3\", \"mocks\")[2]",
+  "ok": true
+ },
+ "south_S_J3": {
+  "printed": "0.605",
+  "value": 0.6051916536698883,
+  "source": "var(\"southern cap strip\", \"S\", \"J3\")",
+  "ok": true
+ },
+ "south_S_J3_mock": {
+  "printed": "0.538",
+  "value": 0.537506430434425,
+  "source": "var(\"southern cap strip\", \"S\", \"J3\", \"mocks\")[1]",
+  "ok": true
+ },
+ "south_H_C3": {
+  "printed": "0.072",
+  "value": 0.07175202633575328,
+  "source": "var(\"southern cap strip\", \"H\", \"C3\")",
+  "ok": true
+ },
+ "north2_S_J3": {
+  "printed": "0.356",
+  "value": 0.3557772465867541,
+  "source": "var(\"strip Dec 30-40\", \"S\", \"J3\")",
+  "ok": true
+ },
+ "north2_S_J3_mock": {
+  "printed": "0.404",
+  "value": 0.40376011471546763,
+  "source": "var(\"strip Dec 30-40\", \"S\", \"J3\", \"mocks\")[1]",
+  "ok": true
+ },
+ "H_C3_all_laws_min": {
+  "printed": "0.067",
+  "value": 0.06681018797725433,
+  "source": "min(var(\"distance \"+k, \"H\", \"C3\") for k in (\"om15\", \"om50\", \"eds\", \"hub\"))",
+  "ok": true
+ },
+ "H_C3_all_laws_max": {
+  "printed": "0.069",
+  "value": 0.06859186621309064,
+  "source": "max(var(\"distance \"+k, \"H\", \"C3\") for k in (\"om15\", \"om50\", \"eds\", \"hub\"))",
+  "ok": true
+ },
+ "hub_Sc_C3": {
+  "printed": "0.220",
+  "value": 0.21962291062971978,
+  "source": "var(\"distance hub\", \"Sc\", \"C3\")",
+  "ok": true
+ },
+ "hub_Sc_C3_mock": {
+  "printed": "0.191",
+  "value": 0.19120959225594908,
+  "source": "var(\"distance hub\", \"Sc\", \"C3\", \"mocks\")[1]",
+  "ok": true
+ },
+ "eds_Sc_C3": {
+  "printed": "0.054",
+  "value": 0.05357929187864411,
+  "source": "var(\"distance eds\", \"Sc\", \"C3\")",
+  "ok": true
+ },
+ "H_C3_regions_min": {
+  "printed": "0.055",
+  "value": 0.05532953172079281,
+  "source": "min(R[\"vary\"][\"variations\"][n][\"H\"][\"C3\"][\"data\"] for n in R[\"vary\"][\"variations\"])",
+  "ok": true
+ },
+ "H_C3_regions_max": {
+  "printed": "0.074",
+  "value": 0.07444909837929582,
+  "source": "max(R[\"vary\"][\"variations\"][n][\"H\"][\"C3\"][\"data\"] for n in R[\"vary\"][\"variations\"])",
+  "ok": true
+ },
+ "fixed_z0508_J3": {
+  "printed": "0.086",
+  "value": 0.08575779959112073,
+  "source": "R[\"fixed_centres_ranges\"][\"z 0.5-0.8\"][\"J3\"][\"fixed\"]",
+  "ok": true
+ },
+ "fixed_z0608_J3": {
+  "printed": "0.092",
+  "value": 0.09190589201430101,
+  "source": "R[\"fixed_centres_ranges\"][\"z 0.6-0.8\"][\"J3\"][\"fixed\"]",
+  "ok": true
+ },
+ "fixed_z0407_J3": {
+  "printed": "0.072",
+  "value": 0.07239267249755588,
+  "source": "R[\"fixed_centres_ranges\"][\"z 0.4-0.7\"][\"J3\"][\"fixed\"]",
+  "ok": true
+ },
+ "fixed_south_J3": {
+  "printed": "0.376",
+  "value": 0.375604689128112,
+  "source": "R[\"fixed_centres_ranges\"][\"southern cap strip\"][\"J3\"][\"fixed\"]",
+  "ok": true
+ },
+ "spread_100": {
+  "printed": "0.425",
+  "value": 0.4247012071542286,
+  "source": "R[\"vary\"][\"spread\"][\"over spheres\"][\"100\"][\"data\"]",
+  "ok": true
+ },
+ "spread_100_mock": {
+  "printed": "0.446",
+  "value": 0.44610811493921226,
+  "source": "R[\"vary\"][\"spread\"][\"over spheres\"][\"100\"][\"mocks\"][1]",
+  "ok": true
+ },
+ "spread_200": {
+  "printed": "0.252",
+  "value": 0.25198313764062064,
+  "source": "R[\"vary\"][\"spread\"][\"over spheres\"][\"200\"][\"data\"]",
+  "ok": true
+ },
+ "spread_200_mock": {
+  "printed": "0.245",
+  "value": 0.24450127209231964,
+  "source": "R[\"vary\"][\"spread\"][\"over spheres\"][\"200\"][\"mocks\"][1]",
+  "ok": true
+ },
+ "pieces_100": {
+  "printed": "0.045",
+  "value": 0.04512185351363848,
+  "source": "R[\"vary\"][\"spread\"][\"over eight pieces\"][\"100\"][\"data\"]",
+  "ok": true
+ },
+ "pieces_100_mock": {
+  "printed": "0.059",
+  "value": 0.058814028140329544,
+  "source": "R[\"vary\"][\"spread\"][\"over eight pieces\"][\"100\"][\"mocks\"][1]",
+  "ok": true
+ },
+ "pieces_300": {
+  "printed": "0.081",
+  "value": 0.0807330133879244,
+  "source": "R[\"vary\"][\"spread\"][\"over eight pieces\"][\"300\"][\"data\"]",
+  "ok": true
+ },
+ "pieces_300_mock": {
+  "printed": "0.072",
+  "value": 0.07195525239603748,
+  "source": "R[\"vary\"][\"spread\"][\"over eight pieces\"][\"300\"][\"mocks\"][1]",
+  "ok": true
+ },
+ "L150_K3": {
+  "printed": "0.31",
+  "value": 0.3078530888462342,
+  "source": "reach(\"L150\", \"gamma\", \"LRG2\", \"K3\")[1]",
+  "ok": true
+ },
+ "L250_K3": {
+  "printed": "0.48",
+  "value": 0.48457562521246755,
+  "source": "reach(\"L250\", \"gamma\", \"LRG2\", \"K3\")[1]",
+  "ok": true
+ },
+ "L400_K3": {
+  "printed": "0.60",
+  "value": 0.5960968911451316,
+  "source": "reach(\"L400\", \"gamma\", \"LRG2\", \"K3\")[1]",
+  "ok": true
+ },
+ "L_all_seen": {
+  "printed": "1.00",
+  "value": 1.0,
+  "source": "min(reach(c, \"seen\", \"K3\") for c in (\"L150\", \"L250\", \"L400\"))",
+  "ok": true
+ },
+ "f05_seen": {
+  "printed": "0.66",
+  "value": 0.66,
+  "source": "reach(\"f05\", \"seen_K3_or_K4\")",
+  "ok": true
+ },
+ "f10_seen": {
+  "printed": "0.97",
+  "value": 0.97,
+  "source": "reach(\"f10\", \"seen_K3_or_K4\")",
+  "ok": true
+ },
+ "f20_seen": {
+  "printed": "0.98",
+  "value": 0.98,
+  "source": "reach(\"f20\", \"seen_K3_or_K4\")",
+  "ok": true
+ },
+ "f05_adj": {
+  "printed": "0.71",
+  "value": 0.71,
+  "source": "reach(\"f05 adjusted\", \"seen_or_impossible\")",
+  "ok": true
+ },
+ "f10_adj": {
+  "printed": "1.00",
+  "value": 1.0,
+  "source": "reach(\"f10 adjusted\", \"seen_or_impossible\")",
+  "ok": true
+ },
+ "f10_I2": {
+  "printed": "0.21",
+  "value": 0.21,
+  "source": "reach(\"f10\", \"excess_0_1\")",
+  "ok": true
+ },
+ "f20_I2": {
+  "printed": "0.76",
+  "value": 0.76,
+  "source": "reach(\"f20\", \"excess_0_1\")",
+  "ok": true
+ },
+ "f40_I2": {
+  "printed": "0.98",
+  "value": 0.98,
+  "source": "reach(\"f40\", \"excess_0_1\")",
+  "ok": true
+ },
+ "f05_as_low": {
+  "printed": "0.00",
+  "value": 0.0,
+  "source": "reach(\"f05\", \"as_low_as_data_K3\")",
+  "ok": true
+ },
+ "b_as_low": {
+  "printed": "0.39",
+  "value": 0.39,
+  "source": "reach(\"homogeneous (b)\", \"as_low_as_data_K3\")",
+  "ok": true
+ },
+ "b_as_low_K4": {
+  "printed": "0.04",
+  "value": 0.04,
+  "source": "reach(\"homogeneous (b)\", \"as_low_as_data_K4\")",
+  "ok": true
+ },
+ "f05_shift_K3": {
+  "printed": "0.015",
+  "value": 0.014546466837918971,
+  "source": "reach(\"f05\", \"gamma\", \"LRG2\", \"K3\")[1]-reach(\"homogeneous (b)\", \"gamma\", \"LRG2\", \"K3\")[1]",
+  "ok": true
+ },
+ "f10_called_hom": {
+  "printed": "0.04",
+  "value": 0.04,
+  "source": "max(reach(\"f10\", \"called_homogeneous_below_160\").values())",
+  "ok": true
+ },
+ "f10_K3": {
+  "printed": "0.124",
+  "value": 0.12391780460222458,
+  "source": "reach(\"f10\", \"gamma\", \"LRG2\", \"K3\")[1]",
+  "ok": true
+ },
+ "beyond_100_360": {
+  "printed": "0.326",
+  "value": 0.3264798420902642,
+  "source": "R[\"reach\"][\"beyond_300\"][\"100-360\"][\"data\"]",
+  "ok": true
+ },
+ "beyond_100_360_b": {
+  "printed": "0.328",
+  "value": 0.3283248279646561,
+  "source": "R[\"reach\"][\"beyond_300\"][\"100-360\"][\"b\"][1]",
+  "ok": true
+ },
+ "spread_50": {
+  "printed": "0.636",
+  "value": 0.6359562811034044,
+  "source": "R[\"vary\"][\"spread\"][\"over spheres\"][\"50\"][\"data\"]",
+  "ok": true
+ },
+ "spread_50_mock": {
+  "printed": "0.785",
+  "value": 0.7847255994582606,
+  "source": "R[\"vary\"][\"spread\"][\"over spheres\"][\"50\"][\"mocks\"][1]",
+  "ok": true
+ },
+ "N_LRG": {
+  "printed": "244366",
+  "value": 244366.0,
+  "source": "R[\"exchange_data/LRG_NGC\"][\"N\"]",
+  "ok": true
+ },
+ "C1_hi": {
+  "printed": "37.4",
+  "value": 37.4067773525826,
+  "source": "R[\"exchange_data/LRG_NGC\"][\"intervals\"][\"com\"][\"C1\"][1]",
+  "ok": true
+ },
+ "C2_lo": {
+  "printed": "37.2",
+  "value": 37.15750666559086,
+  "source": "R[\"exchange_data/LRG_NGC\"][\"intervals\"][\"com\"][\"C2\"][0]",
+  "ok": true
+ },
+ "C2_hi": {
+  "printed": "74.3",
+  "value": 74.31501333118172,
+  "source": "R[\"exchange_data/LRG_NGC\"][\"intervals\"][\"com\"][\"C2\"][1]",
+  "ok": true
+ },
+ "C3_lo": {
+  "printed": "72.3",
+  "value": 72.34089226206063,
+  "source": "R[\"exchange_data/LRG_NGC\"][\"intervals\"][\"com\"][\"C3\"][0]",
+  "ok": true
+ },
+ "C3_hi": {
+  "printed": "108.5",
+  "value": 108.51133839309094,
+  "source": "R[\"exchange_data/LRG_NGC\"][\"intervals\"][\"com\"][\"C3\"][1]",
+  "ok": true
+ },
+ "regional_exact": {
+  "printed": "11",
+  "value": 11.0,
+  "source": "sum(a == b for k in (\"VL2\", \"VL3\", \"VL4\", \"VL5\") for a, b in zip(R[\"sample_identification3\"][\"v1.2 dL Mpc \"+k][\"found\"][1:], R[\"sample_identification3\"][\"v1.2 dL Mpc \"+k][\"paper\"][1:]))",
+  "ok": true
+ },
+ "com_excess_min": {
+  "printed": "1.28",
+  "value": 1.2815435284210992,
+  "source": "min(R[\"sample_identification3\"][\"v1.2 dC Mpc \"+k][\"found\"][0]/R[\"sample_identification3\"][\"v1.2 dC Mpc \"+k][\"paper\"][0] for k in (\"VL2\", \"VL3\", \"VL4\", \"VL5\"))",
+  "ok": true
+ },
+ "com_excess_max": {
+  "printed": "1.78",
+  "value": 1.7762604868103304,
+  "source": "max(R[\"sample_identification3\"][\"v1.2 dC Mpc \"+k][\"found\"][0]/R[\"sample_identification3\"][\"v1.2 dC Mpc \"+k][\"paper\"][0] for k in (\"VL2\", \"VL3\", \"VL4\", \"VL5\"))",
+  "ok": true
+ },
+ "decade_LRG": {
+  "printed": "0.777",
+  "value": 0.7771748308418925,
+  "source": "R[\"data_slb\"][\"LRG\"][\"even\"][\"slope\"][\"decade\"]",
+  "ok": true
+ },
+ "fig_J2": {
+  "printed": "0.257",
+  "value": 0.2567285859522852,
+  "source": "R[\"data_slb\"][\"LRG\"][\"check\"][\"figure_slope\"][\"J2\"]",
+  "ok": true
+ },
+ "fig_J3": {
+  "printed": "0.414",
+  "value": 0.4138829065098424,
+  "source": "R[\"data_slb\"][\"LRG\"][\"check\"][\"figure_slope\"][\"J3\"]",
+  "ok": true
+ },
+ "Scom_J3_b": {
+  "printed": "0.067",
+  "value": 0.06734313443303108,
+  "source": "mock(\"LRG_NGC\", \"J3\", \"com/full/V\", \"b\")",
+  "ok": true
+ },
+ "Scom_J3_b_lo": {
+  "printed": "0.039",
+  "value": 0.03911117734387517,
+  "source": "mock(\"LRG_NGC\", \"J3\", \"com/full/V\", \"b\", 0)",
+  "ok": true
+ },
+ "Scom_J3_a": {
+  "printed": "0.003",
+  "value": 0.0031232236651703715,
+  "source": "mock(\"LRG_NGC\", \"J3\", \"com/full/V\", \"a\")",
+  "ok": true
+ },
+ "Scom_J2_b": {
+  "printed": "0.196",
+  "value": 0.1963670626282692,
+  "source": "mock(\"LRG_NGC\", \"J2\", \"com/full/V\", \"b\")",
+  "ok": true
+ },
+ "S_J2_b": {
+  "printed": "0.273",
+  "value": 0.2730715572834015,
+  "source": "mock(\"LRG_NGC\", \"J2\", \"dl/full/V\", \"b\")",
+  "ok": true
+ },
+ "S_uCOM_J3_hi": {
+  "printed": "0.140",
+  "value": 0.14028639718890187,
+  "source": "mock(\"LRG_NGC\", \"J3\", \"dl/full/uCOM\", \"b\", 2)",
+  "ok": true
+ },
+ "H_J3_b_lo": {
+  "printed": "0.057",
+  "value": 0.056905406434088944,
+  "source": "mock(\"LRG_NGC\", \"J3\", H0, \"b\", 0)",
+  "ok": true
+ },
+ "H_J3_b_hi": {
+  "printed": "0.077",
+  "value": 0.07695019431412217,
+  "source": "mock(\"LRG_NGC\", \"J3\", H0, \"b\", 2)",
+  "ok": true
+ },
+ "H_J3_err": {
+  "printed": "0.006",
+  "value": 0.006390268397198233,
+  "source": "jk(\"LRG_NGC\", \"J3\", H0)",
+  "ok": true
+ },
+ "Scom_J3_err": {
+  "printed": "0.015",
+  "value": 0.01486731801193502,
+  "source": "jk(\"LRG_NGC\", \"J3\", \"com/full/V\")",
+  "ok": true
+ },
+ "S_J2_err": {
+  "printed": "0.009",
+  "value": 0.008691985954666626,
+  "source": "jk(\"LRG_NGC\", \"J2\", \"dl/full/V\")",
+  "ok": true
+ },
+ "effect_complete": {
+  "printed": "0.001",
+  "value": 0.001237765317544326,
+  "source": "abs(step(\"LRG_NGC\", \"J3\", \"5 completeness\", \"S\")-data(\"LRG_NGC\", \"J3\", \"dl/full/V\"))",
+  "ok": true
+ },
+ "effect_weights": {
+  "printed": "0.016",
+  "value": 0.016424518560500423,
+  "source": "abs(step(\"LRG_NGC\", \"J3\", \"6 weights\", \"S\")-data(\"LRG_NGC\", \"J3\", \"dl/full/V\"))",
+  "ok": true
+ },
+ "effect_distance": {
+  "printed": "0.33",
+  "value": 0.32610901331856423,
+  "source": "abs(step(\"LRG_NGC\", \"J3\", \"1 distance\", \"S\")-data(\"LRG_NGC\", \"J3\", \"dl/full/V\"))",
+  "ok": true
+ },
+ "all3_S_J3": {
+  "printed": "0.063",
+  "value": 0.06294662217172041,
+  "source": "step(\"LRG_NGC\", \"J3\", \"1+2+3 (all major)\", \"S\")",
+  "ok": true
+ },
+ "all3_H_J3": {
+  "printed": "0.400",
+  "value": 0.3996521698729087,
+  "source": "step(\"LRG_NGC\", \"J3\", \"1+2+3 (all major)\", \"H\")",
+  "ok": true
+ },
+ "H_dl_J3": {
+  "printed": "0.063",
+  "value": 0.06346618326272006,
+  "source": "step(\"LRG_NGC\", \"J3\", \"1 distance\", \"H\")",
+  "ok": true
+ },
+ "H_full_J3": {
+  "printed": "0.085",
+  "value": 0.08508648277149365,
+  "source": "step(\"LRG_NGC\", \"J3\", \"2 boundary\", \"H\")",
+  "ok": true
+ },
+ "H_vol_J3": {
+  "printed": "0.269",
+  "value": 0.2687533018457664,
+  "source": "step(\"LRG_NGC\", \"J3\", \"3 volume/random count as H does it\", \"H\")",
+  "ok": true
+ },
+ "H_vol_J2": {
+  "printed": "0.315",
+  "value": 0.31540740655198124,
+  "source": "step(\"LRG_NGC\", \"J2\", \"3 volume/random count as H does it\", \"H\")",
+  "ok": true
+ },
+ "S_nz_J2": {
+  "printed": "0.193",
+  "value": 0.19276426270773325,
+  "source": "step(\"LRG_NGC\", \"J2\", \"3 volume/random count as H does it\", \"S\")",
+  "ok": true
+ },
+ "diff_J2": {
+  "printed": "0.066",
+  "value": 0.0663680923952081,
+  "source": "data(\"LRG_NGC\", \"J2\", \"dl/full/V\")-data(\"LRG_NGC\", \"J2\", H0)",
+  "ok": true
+ },
+ "step3_J2_from_H_mocks": {
+  "printed": "0.05",
+  "value": 0.045903296462467935,
+  "source": "step(\"LRG_NGC\", \"J2\", \"3 volume/random count as H does it\", \"H\", \"mock_share\")",
+  "ok": true
+ },
+ "step3_J2_from_S": {
+  "printed": "0.78",
+  "value": 0.7793343145250343,
+  "source": "step(\"LRG_NGC\", \"J2\", \"3 volume/random count as H does it\", \"S\", \"share\")",
+  "ok": true
+ },
+ "step3_J2_from_H": {
+  "printed": "0.37",
+  "value": 0.3727423925477903,
+  "source": "step(\"LRG_NGC\", \"J2\", \"3 volume/random count as H does it\", \"H\", \"share\")",
+  "ok": true
+ },
+ "spheres_300": {
+  "printed": "102",
+  "value": 101.95083247053486,
+  "source": "R[\"exchange_data/LRG_NGC\"][\"volume_over_sphere\"][\"dl\"][26]",
+  "ok": true
+ },
+ "jk_ratio_J3": {
+  "printed": "1.25",
+  "value": 1.2515045693640845,
+  "source": "X[\"calibration\"][\"LRG_NGC_b dl/full/V/1/out/plain J3\"][\"ratio\"]",
+  "ok": true
+ },
+ "jk_ratio_H": {
+  "printed": "0.84",
+  "value": 0.835706703537554,
+  "source": "X[\"calibration\"][\"LRG_NGC_b com/any/nz/WF/in/wt C3\"][\"ratio\"]",
+  "ok": true
+ },
+ "H2_ci_lo": {
+  "printed": "0.82",
+  "value": 0.8209403467172924,
+  "source": "R[\"h2_fractal_side\"][\"counts\"][\"c_FRs\"][\"ci95\"][0]",
+  "ok": true
+ },
+ "H2_ci_hi": {
+  "printed": "0.96",
+  "value": 0.957979573457174,
+  "source": "R[\"h2_fractal_side\"][\"counts\"][\"c_FRs\"][\"ci95\"][1]",
+  "ok": true
+ },
+ "H2_K3_lo": {
+  "printed": "0.024",
+  "value": 0.02357109416643813,
+  "source": "X[\"rules\"][\"H2\"][\"mock_b\"][0]",
+  "ok": true
+ },
+ "I2_LRG1_K4": {
+  "printed": "0.029",
+  "value": 0.02947524884400145,
+  "source": "X[\"rules\"][\"I2\"][\"entries\"][1][\"data\"]",
+  "ok": true
+ },
+ "I2_LRG2_K4": {
+  "printed": "0.030",
+  "value": 0.03039435667823118,
+  "source": "X[\"rules\"][\"I2\"][\"entries\"][3][\"data\"]",
+  "ok": true
+ },
+ "f10_K4": {
+  "printed": "0.088",
+  "value": 0.08821515460640206,
+  "source": "reach(\"f10\", \"gamma\", \"LRG2\", \"K4\")[1]",
+  "ok": true
+ },
+ "b_K3": {
+  "printed": "0.059",
+  "value": 0.05897824965016663,
+  "source": "reach(\"homogeneous (b)\", \"gamma\", \"LRG2\", \"K3\")[1]",
+  "ok": true
+ },
+ "randoms_Scom_J2": {
+  "printed": "-0.005",
+  "value": -0.005299490293270775,
+  "source": "R[\"s_on_randoms\"][\"gamma\"][\"weighted com\"][\"C2\"][0]",
+  "ok": true
+ },
+ "vary_excess_share": {
+  "printed": "0.23",
+  "value": 0.23,
+  "source": "R[\"vary\"][\"family\"][\"mocks_with_as_large_an_excess\"]",
+  "ok": true
+ },
+ "fixed_uni_moving_J2": {
+  "printed": "0.092",
+  "value": 0.0917039906124669,
+  "source": "R[\"fixed_centres\"][\"uniform\"][\"moving\"][\"gamma\"][\"J2\"]",
+  "ok": true
+ },
+ "max_entry_excess": {
+  "printed": "0.024",
+  "value": 0.023761787396207046,
+  "source": "max(v[\"data\"]-v[\"mocks\"][\"LRG_NGC_b\"][2] for v in X[\"table\"][\"LRG_NGC\"].values())",
+  "ok": true
+ },
+ "fixed_decl3040_J3": {
+  "printed": "0.164",
+  "value": 0.1642908626504924,
+  "source": "R[\"fixed_centres_ranges\"][\"strip Dec 30-40\"][\"J3\"][\"fixed\"]",
+  "ok": true
+ },
+ "centres_first": {
+  "printed": "207911",
+  "value": 207911.0,
+  "source": "R[\"fixed_centres\"][\"data\"][\"moving\"][\"centres\"][0]",
+  "ok": true
+ },
+ "centres_50": {
+  "printed": "198948",
+  "value": 198948.0,
+  "source": "R[\"fixed_centres\"][\"data\"][\"moving\"][\"centres\"][1]",
+  "ok": true
+ },
+ "hub_H_C3": {
+  "printed": "0.067",
+  "value": 0.06681018797725433,
+  "source": "var(\"distance hub\", \"H\", \"C3\")",
+  "ok": true
+ },
+ "z0407_excess": {
+  "printed": "0.018",
+  "value": 0.017655694294318014,
+  "source": "var(\"z 0.4-0.7\", \"S\", \"J3\")-var(\"z 0.4-0.7\", \"S\", \"J3\", \"mocks\")[2]",
+  "ok": true
+ },
+ "entries_outside_small": {
+  "printed": "14",
+  "value": 14.0,
+  "source": "outside(\"LRG_NGC\", (\"J1\",))[1]",
+  "ok": true
+ },
+ "var_above": {
+  "printed": "10",
+  "value": 10.0,
+  "source": "sum(e[\"data\"] > e[\"mocks\"][2] for n in R[\"vary\"][\"variations\"].values() for m in n.values() for e in m.values())",
+  "ok": true
+ },
+ "var_below": {
+  "printed": "8",
+  "value": 8.0,
+  "source": "sum(e[\"data\"] < e[\"mocks\"][0] for n in R[\"vary\"][\"variations\"].values() for m in n.values() for e in m.values())",
+  "ok": true
+ },
+ "var_north_entries": {
+  "printed": "145",
+  "value": 145.0,
+  "source": "R[\"vary\"][\"family\"][\"entries\"]",
+  "ok": true
+ },
+ "var_north_outside": {
+  "printed": "16",
+  "value": 16.0,
+  "source": "R[\"vary\"][\"family\"][\"outside\"]",
+  "ok": true
+ },
+ "cutoff_LRG_com_h_how": {
+  "printed": "155.3",
+  "value": 155.25158376397607,
+  "source": "R[\"largest_spheres\"][\"comoving\"][\"0.3152\"][\"radius_Mpc_h\"]",
+  "ok": true
+ },
+ "cutoff_LRG_com_h_again": {
+  "printed": "156.4",
+  "value": 156.43849728057396,
+  "source": "R[\"largest_spheres\"][\"comoving\"][\"0.3\"][\"radius_Mpc_h\"]",
+  "ok": true
+ },
+ "cutoff_LRG_dL_again": {
+  "printed": "402.3",
+  "value": 402.27042157861877,
+  "source": "R[\"largest_spheres\"][\"luminosity\"][\"radius_Mpc\"]",
+  "ok": true
+ },
+ "sphere_L_z": {
+  "printed": "0.747",
+  "value": 0.7473806435889566,
+  "source": "R[\"largest_spheres\"][\"luminosity\"][\"centre_z\"]",
+  "ok": true
+ },
+ "sphere_C_z": {
+  "printed": "0.720",
+  "value": 0.7202548942885806,
+  "source": "R[\"largest_spheres\"][\"comoving\"][\"0.3\"][\"centre_z\"]",
+  "ok": true
+ },
+ "sphere_L_across": {
+  "printed": "161",
+  "value": 161.01044854303393,
+  "source": "R[\"largest_spheres\"][\"image\"][\"0.3\"][\"across\"]",
+  "ok": true
+ },
+ "sphere_L_far": {
+  "printed": "102",
+  "value": 102.38726015081716,
+  "source": "R[\"largest_spheres\"][\"image\"][\"0.3\"][\"away_from_us\"]",
+  "ok": true
+ },
+ "sphere_L_near": {
+  "printed": "108",
+  "value": 107.7103869331213,
+  "source": "R[\"largest_spheres\"][\"image\"][\"0.3\"][\"towards_us\"]",
+  "ok": true
+ },
+ "sphere_L_volume": {
+  "printed": "140",
+  "value": 139.68111917898426,
+  "source": "R[\"largest_spheres\"][\"image\"][\"0.3\"][\"equal_volume_radius\"]",
+  "ok": true
+ },
+ "zbar_J2": {
+  "printed": "0.642",
+  "value": 0.6418206421749163,
+  "source": "R[\"exchange_data/LRG_NGC\"][\"zbar\"][\"J2\"]",
+  "ok": true
+ },
+ "zbar_J3": {
+  "printed": "0.678",
+  "value": 0.6778410231946803,
+  "source": "R[\"exchange_data/LRG_NGC\"][\"zbar\"][\"J3\"]",
+  "ok": true
+ },
+ "factor_J2": {
+  "printed": "0.372",
+  "value": 0.3715750666559086,
+  "source": "R[\"exchange_data/LRG_NGC\"][\"factor\"][\"J2\"]",
+  "ok": true
+ },
+ "factor_J3": {
+  "printed": "0.362",
+  "value": 0.36170446131030315,
+  "source": "R[\"exchange_data/LRG_NGC\"][\"factor\"][\"J3\"]",
+  "ok": true
+ },
+ "half_odd_miss": {
+  "printed": "100",
+  "value": 100.0,
+  "source": "max(abs(a-b) for a, b in zip(R[\"lrg_half\"][\"found\"][\"v1.2 odd rows\"], R[\"lrg_half\"][\"paper\"]))",
+  "ok": true
+ },
+ "half_even_dev": {
+  "printed": "1.9",
+  "value": 1.90458041133027,
+  "source": "100*max(abs(a/b-1) for r, a, b in zip(R[\"data_slb\"][\"LRG\"][\"r\"], R[\"data_slb\"][\"LRG\"][\"even\"][\"n\"], R[\"data_slb\"][\"LRG\"][\"fig_n\"]) if 1.5 <= r <= 20)",
+  "ok": true
+ },
+ "half_random_dev": {
+  "printed": "48",
+  "value": 48.44469999740855,
+  "source": "100*max(a/b-1 for r, a, b in zip(R[\"data_slb\"][\"LRG\"][\"r\"], R[\"data_slb\"][\"LRG\"][\"random\"][\"n_mean\"], R[\"data_slb\"][\"LRG\"][\"fig_n\"]) if 1.5 <= r <= 20)",
+  "ok": true
+ },
+ "anyV_dl_a": {
+  "printed": "0.244",
+  "value": 0.2437945231795311,
+  "source": "mock(\"LRG_NGC\", \"J3\", \"dl/any/V\", \"a\")",
+  "ok": true
+ },
+ "anyV_com_a": {
+  "printed": "0.203",
+  "value": 0.20260846614837646,
+  "source": "mock(\"LRG_NGC\", \"J3\", \"com/any/V\", \"a\")",
+  "ok": true
+ },
+ "anyL_J3": {
+  "printed": "0.060",
+  "value": 0.059739089445870634,
+  "source": "data(\"LRG_NGC\", \"J3\", \"dl/any/uDL\")",
+  "ok": true
+ },
+ "fullL_J3": {
+  "printed": "0.408",
+  "value": 0.40814568926753636,
+  "source": "data(\"LRG_NGC\", \"J3\", \"dl/full/uDL\")",
+  "ok": true
+ },
+ "fullL_a": {
+  "printed": "0.318",
+  "value": 0.3177284896373749,
+  "source": "mock(\"LRG_NGC\", \"J3\", \"dl/full/uDL\", \"a\")",
+  "ok": true
+ },
+ "other_ten_max": {
+  "printed": "0.027",
+  "value": 0.027358073741197586,
+  "source": "sorted(mock(\"LRG_NGC\", \"J3\", f\"{s}/{b}/{n}\", \"a\") for s in (\"dl\", \"com\") for b in (\"full\", \"any\") for n in (\"V\", \"uDL\", \"uCOM\", \"nz\") if (s, n) != (\"com\", \"uDL\"))[9]",
+  "ok": true
+ },
+ "f10_adj_impossible": {
+  "printed": "39",
+  "value": 39.0,
+  "source": "100*reach(\"f10 adjusted\", \"impossible\")",
+  "ok": true
+ },
+ "f10_adj_rest": {
+  "printed": "61",
+  "value": 61.0,
+  "source": "100-100*reach(\"f10 adjusted\", \"impossible\")",
+  "ok": true
+ },
+ "f10_old_k": {
+  "printed": "97",
+  "value": 97.0,
+  "source": "R[\"reach_check\"][\"old_fields_old_thresholds\"][\"f10\"][\"noticed\"]",
+  "ok": true
+ },
+ "f10_old_lo": {
+  "printed": "0.91",
+  "value": 0.91482394702572,
+  "source": "R[\"reach_check\"][\"old_fields_old_thresholds\"][\"f10\"][\"ci95\"][0]",
+  "ok": true
+ },
+ "f10_old_hi": {
+  "printed": "0.99",
+  "value": 0.9937700284616936,
+  "source": "R[\"reach_check\"][\"old_fields_old_thresholds\"][\"f10\"][\"ci95\"][1]",
+  "ok": true
+ },
+ "f05_old_k": {
+  "printed": "66",
+  "value": 66.0,
+  "source": "R[\"reach_check\"][\"old_fields_old_thresholds\"][\"f05\"][\"noticed\"]",
+  "ok": true
+ },
+ "VL_dev": {
+  "printed": "2.4",
+  "value": 2.3711893758911695,
+  "source": "100*max(abs(a/b-1) for q in (\"VL2\", \"VL3\", \"VL4\", \"VL5\") for r, a, b, c in zip(*(R[\"data_slb\"][\"samples\"][q][k] for k in (\"r\", \"n\", \"fig_n\", \"centres\"))) if c > 1000 and r >= 1 and b)",
+  "ok": true
+ },
+ "f10_new_k": {
+  "printed": "97",
+  "value": 97.0,
+  "source": "R[\"reach_check\"][\"new_fields_old_thresholds\"][\"f10\"][\"noticed\"]",
+  "ok": true
+ },
+ "f10_new_lo": {
+  "printed": "0.91",
+  "value": 0.91482394702572,
+  "source": "R[\"reach_check\"][\"new_fields_old_thresholds\"][\"f10\"][\"ci95\"][0]",
+  "ok": true
+ },
+ "f10_new_hi": {
+  "printed": "0.99",
+  "value": 0.9937700284616936,
+  "source": "R[\"reach_check\"][\"new_fields_old_thresholds\"][\"f10\"][\"ci95\"][1]",
+  "ok": true
+ },
+ "f05_new_k": {
+  "printed": "73",
+  "value": 73.0,
+  "source": "R[\"reach_check\"][\"new_fields_old_thresholds\"][\"f05\"][\"noticed\"]",
+  "ok": true
+ },
+ "f00_new_k": {
+  "printed": "0",
+  "value": 0.0,
+  "source": "R[\"reach_check\"][\"new_fields_old_thresholds\"][\"f00\"][\"noticed\"]",
+  "ok": true
+ },
+ "f00_new_lo": {
+  "printed": "0.00",
+  "value": 0.0,
+  "source": "R[\"reach_check\"][\"new_fields_old_thresholds\"][\"f00\"][\"ci95\"][0]",
+  "ok": true
+ },
+ "f00_new_hi": {
+  "printed": "0.04",
+  "value": 0.03621669264517641,
+  "source": "R[\"reach_check\"][\"new_fields_old_thresholds\"][\"f00\"][\"ci95\"][1]",
+  "ok": true
+ },
+ "missed_n": {
+  "printed": "15",
+  "value": 15.0,
+  "source": "len(R[\"reach_check\"][\"missed_10_percent_and_more\"])",
+  "ok": true
+ },
+ "missed_all_one_sided": {
+  "printed": "1",
+  "value": 1.0,
+  "source": "all(m[\"smaller_below_threshold_in_both_intervals\"] for m in R[\"reach_check\"][\"missed_10_percent_and_more\"])",
+  "ok": true
+ },
+ "missed_min": {
+  "printed": "0.25",
+  "value": 0.2540059829610622,
+  "source": "min(m[\"larger_K3\"] for m in R[\"reach_check\"][\"missed_10_percent_and_more\"])",
+  "ok": true
+ }
+}

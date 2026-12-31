@@ -1,0 +1,1258 @@
+[
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/BGS_BRIGHT-21.5_NGC_clustering.dat.fits",
+  "version": "v1.5",
+  "file": "BGS_BRIGHT-21.5_NGC_clustering.dat.fits",
+  "bytes": 25470720,
+  "sha256": "b67e8e3ee579d9673089f2c9c6930b793a2bf1895f85198472fb7fc5aa392825",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:32:52+00:00",
+  "rows": 217614,
+  "reduced_dir": "data/desi/v1.5/BGS_BRIGHT-21.5_NGC_dat",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 1741040,
+    "sha256": "91bbc056fbba496834f413066d0951cc33893e1a57e003e4513d86e84a97c0de"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 1741040,
+    "sha256": "86a3cd5909fe57d472f7899e02c4d62a89651750ea2fc2c25ce071875bec25ef"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 1741040,
+    "sha256": "15b7c4fefbb9f2036c0cfe10b7d73746695af0ed2fe87eb383cc878376329124"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 870584,
+    "sha256": "d5cadcd827b2e9e38da1eadf53d1a9f70c14b160871c9f58b94ab88fccb9347e"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 870584,
+    "sha256": "abfe68b5fe0834efe689e9c95f864e1ec67c3c6248611767c6d930ef42dc9361"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 870584,
+    "sha256": "5558bbb1bb241991565712c1b800a5a97503131e8f436eb3f14c6bdf66d9659d"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 870584,
+    "sha256": "68cc5d7d77ffcd0b80e5807571482a10c2f4ace43751f848bdf4653f346ec666"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 870584,
+    "sha256": "dfe49cc8e44ac6bbcec5f41ed425420b98c07ffbc0b06474e2ce6124f082ff4d"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 870584,
+    "sha256": "7fa84763292fc8375935498ec3fc8fb3eca2a07f154f88da8d4160db398b76dd"
+   },
+   "NX": {
+    "dtype": "<f4",
+    "bytes": 870584,
+    "sha256": "ee0574e05ef9ce6f0db52404f508a5ad25f250b795c3dd963673bdda9cf53874"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 435356,
+    "sha256": "5138b2caea039e13acb8e3bedc758a8254b28cf36694a456dea7b1e0e2501782"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 217742,
+    "sha256": "4ff3156db4264de833a4a07068492eb6c9b302edd9331ac43fa8f43d64e8f722"
+   },
+   "TARGETID": {
+    "dtype": "<i8",
+    "bytes": 1741040,
+    "sha256": "89034032090a278f71ab8eebe7b26044e7f3bc4a8810ac95ccde2b2c44cb1d0e"
+   },
+   "flux_g_dered": {
+    "dtype": "<f4",
+    "bytes": 870584,
+    "sha256": "6a1baf1b9d76791d9404c1e67184ed34a84044650a738f830bbe5e9d61614dec"
+   },
+   "flux_r_dered": {
+    "dtype": "<f4",
+    "bytes": 870584,
+    "sha256": "9349be10ec506d58e3f9e3eaedb06dd6938b51643ab87d46df3eccd4c98ba2ab"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/LRG_NGC_clustering.dat.fits",
+  "version": "v1.5",
+  "file": "LRG_NGC_clustering.dat.fits",
+  "bytes": 143196480,
+  "sha256": "84548c4ea5208232f1c2f04416ddf272c72fa31313e3bbb60e67d134f186a027",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:33:03+00:00",
+  "rows": 1476135,
+  "reduced_dir": "data/desi/v1.5/LRG_NGC_dat",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 11809208,
+    "sha256": "e2306969645c09a534784e06de4e73b80fe1fe0b7fe52a62a565dec96f2a8f30"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 11809208,
+    "sha256": "f80e8e716876b824415cbc2902811906c5076d9773a6cf966b5fb1a03c96b6a4"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 11809208,
+    "sha256": "46fb5e72f497012905105b72796c08df212ddaaf1b0047dc5ad6de822ed789b7"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 5904668,
+    "sha256": "3a493d95966d00bf85748e2aec7d06da88098a98a149dabfbcc35af69b909b03"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 5904668,
+    "sha256": "37956f28fdeceee34d7575966bd0cafb10470350cc47666f2f55f50e2f2838b7"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 5904668,
+    "sha256": "3e5aeabb5cae7b040419e96f3748968f61ac9383784fbce02de45d7a018adb50"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 5904668,
+    "sha256": "b0eb974f763d222b90fdd72551371612dc63c2a091635530df8392f7f0005d89"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 5904668,
+    "sha256": "e597438b40e2821a1411858e57b88fb2fa791823339d4fc8db0860c56309d896"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 5904668,
+    "sha256": "81973745c9d730c10c04243585244eded9cf012fea165be7ed5374fbacb1d640"
+   },
+   "NX": {
+    "dtype": "<f4",
+    "bytes": 5904668,
+    "sha256": "fff4b29fe35d1cfc66f777a68493789d76983e6284ab4b2cec55a6c474d7255d"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 2952398,
+    "sha256": "466423498924ffc49cf78f9179581c282ae912c6ff61957dc320eef68206ed35"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 1476263,
+    "sha256": "c8f52479a534e4fa86593fa181479aceee284ee86bb970ff92785bd3e9fa1cb1"
+   },
+   "TARGETID": {
+    "dtype": "<i8",
+    "bytes": 11809208,
+    "sha256": "368f92d235680eb64960037b0d1babac64f3b007913ab21494abdb26702b4767"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/LRG_SGC_clustering.dat.fits",
+  "version": "v1.5",
+  "file": "LRG_SGC_clustering.dat.fits",
+  "bytes": 64272960,
+  "sha256": "ae478557d9ef70257cc689197052515f5ebbc0b23359c81159a8ad3289332e69",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:33:04+00:00",
+  "rows": 662492,
+  "reduced_dir": "data/desi/v1.5/LRG_SGC_dat",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 5300064,
+    "sha256": "960f559d00f64072e7b374c9fdfb4856483c6e20fdd54f2f48508c7f7b070de2"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 5300064,
+    "sha256": "421f758e2482101daa1575e011526cb121abdc7f20b7d3bd2cb4692368b423e4"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 5300064,
+    "sha256": "eb7ac0cb6d4fd3eb7be587cb03277305fe83b47b9b2da1e9c9cbb888d053840e"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 2650096,
+    "sha256": "dc4566b0a13575c1ba194daed794848e3aa034affe166e50424a658d0b4ed8b2"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 2650096,
+    "sha256": "61aac9b9115692ac9d11a9627259433be35e312137fe03c5f4ac12362dadca25"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 2650096,
+    "sha256": "5f35d439d72643da65fc4b2338ad88ddc10e74dc1d4f6a024120261dba66e32c"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 2650096,
+    "sha256": "6125c92e9346bc8aa956077db10be879f68fd72fe28ddcc19045a91be410d425"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 2650096,
+    "sha256": "8e30b541175dca0db0638d91637d65da3dfbdb6d597507beacc4d5f039da3708"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 2650096,
+    "sha256": "37188cd0f003e6fb8cb848a9f80a75b92907c12de41f6149696f1935b485e979"
+   },
+   "NX": {
+    "dtype": "<f4",
+    "bytes": 2650096,
+    "sha256": "58f18bab8e73d00a2cd14dd31d5d3a5172c786093012be9148e7fb6d797dba8b"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 1325112,
+    "sha256": "5086249c4d533f126380e0af282b20c20bcc3dc90e48bf327639192413861194"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 662620,
+    "sha256": "369f0bf766234c493b54852627f824a001239a41e1546ecab87527291695d08a"
+   },
+   "TARGETID": {
+    "dtype": "<i8",
+    "bytes": 5300064,
+    "sha256": "49db46a8bd3f9129bf331a2d5b61f0c6bdd013a612238add79f4a032545411f1"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/BGS_BRIGHT_SGC_clustering.dat.fits",
+  "version": "v1.5",
+  "file": "BGS_BRIGHT_SGC_clustering.dat.fits",
+  "bytes": 122624640,
+  "sha256": "1a411153ebb6f492f45d55ac7347fc702665994c8fd94ffe71f29a160c3fe053",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:33:06+00:00",
+  "rows": 1047989,
+  "reduced_dir": "data/desi/v1.5/BGS_BRIGHT_SGC_dat",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 8384040,
+    "sha256": "9eb6729ff2eeedf4cd8d35bb680133c185b13da48f6ef9ecb7549e80c02f8460"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 8384040,
+    "sha256": "033d6d1d8d4be74964fa6ac546b9011076059f4b3a2d957a5be3fc1f50a7e1fc"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 8384040,
+    "sha256": "be3318dde97b52959c0d11cf158843907ba03ab60dbfd3f1e3240e27c949c5c4"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 4192084,
+    "sha256": "943cbfe632c20b39f921f4e2df1177ec9ef2e07c5b8f6cea8b585e7cf6427493"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 4192084,
+    "sha256": "406ff526826280dc905ba20b0f7ec09af015e82a88a9eb62c37a5d3a38ee5d49"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 4192084,
+    "sha256": "2f5ff2679f7ded7bbcbb83db410c76486f3a12bcb4b0b38517fad3fae97c7d25"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 4192084,
+    "sha256": "957537bf2dac8eb62b542feeffb7bc87e3d3e54136cd2f3308ca5bed396310c2"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 4192084,
+    "sha256": "c8b2740f7471479e7a6a29942aeb07ae6124703fb433e95ededc38e19a35f793"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 4192084,
+    "sha256": "29583a5373b69b487f7f21750fd3c8abac1deb5424bd16c9af20db211ca2ff41"
+   },
+   "NX": {
+    "dtype": "<f4",
+    "bytes": 4192084,
+    "sha256": "4fb7ff8474dd734bdaa463bedf44485e8a8fbf3fd8bee5f59bce1272ce676f48"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 2096106,
+    "sha256": "7ce5683177a74eba011ed4bf5981a2ede17d0f167c6b3404bfd6affda35c40ba"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 1048117,
+    "sha256": "8ccfaaf0a84f7e9097d42e74157855d32a542942a69ae3699d83d6b95818e3a9"
+   },
+   "TARGETID": {
+    "dtype": "<i8",
+    "bytes": 8384040,
+    "sha256": "c8564072b21049436f6ec7935535ce98d1d3bfa2e1ba63ba58395e91023faf7f"
+   },
+   "flux_g_dered": {
+    "dtype": "<f4",
+    "bytes": 4192084,
+    "sha256": "d655e3da23d95f1646ad695b076edf196ed07a132bbdf3e3fd918b5a78eaaa85"
+   },
+   "flux_r_dered": {
+    "dtype": "<f4",
+    "bytes": 4192084,
+    "sha256": "55b2876c6849501abc25d4783ac4023e2a62d05b39684a57b4c07b85b5414874"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/BGS_BRIGHT-21.5_SGC_clustering.dat.fits",
+  "version": "v1.5",
+  "file": "BGS_BRIGHT-21.5_SGC_clustering.dat.fits",
+  "bytes": 9653760,
+  "sha256": "4daf878cc5bfce71c3ee67f91882bd70179643033741af1f1324bdf655c5d98f",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:33:07+00:00",
+  "rows": 82429,
+  "reduced_dir": "data/desi/v1.5/BGS_BRIGHT-21.5_SGC_dat",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 659560,
+    "sha256": "497a8335e745a2191db717640bc1a671bf9d1817fdf4974f623f93691f57e8b0"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 659560,
+    "sha256": "15dbdd051d151d476901135b7a30f07023561c7265a261cb1c85259093030800"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 659560,
+    "sha256": "112b759dc62a0266cd9d9c7bf9a8cb4667c149eba12048a57ecd3e8b998f7635"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 329844,
+    "sha256": "5cb1026f58135fb00146bd067d13e49c60bd45935706bc857698864912d5bb26"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 329844,
+    "sha256": "da50001886f54792edfe80e92736335a3a174f46a42207361f7bc47ea6d130bc"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 329844,
+    "sha256": "a05611041d48eaf7c361b569deab35284d5aa29fd9ddc629ccab518c49841ae4"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 329844,
+    "sha256": "2f384a5680c29451631efd929c0f9b253040c0518a2a4715038419f822fb8a92"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 329844,
+    "sha256": "7942769bb9af1102a3fcfa4815ed3d71db3ccac2c3c1d7d723854b36fda9efa7"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 329844,
+    "sha256": "4dba535c0f220a85bd725ece6718b0642ba30269da857290ce46a024c45884a1"
+   },
+   "NX": {
+    "dtype": "<f4",
+    "bytes": 329844,
+    "sha256": "8dab0cea7f3036a1587c7170916cf708c78bf5338cad21ed0e8890f05e1b890c"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 164986,
+    "sha256": "4e172c3fa56d92ece2b67c9a010c8eb6b1accb4ec847f29464e2e834d98ce27a"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 82557,
+    "sha256": "04bf30b393ff796db24bd2d948505c6aa05b730b5073316fa151d92a803eedc9"
+   },
+   "TARGETID": {
+    "dtype": "<i8",
+    "bytes": 659560,
+    "sha256": "368c17890df1061e25bf0168d3d809a124074cb4fd200bd12719b3f633cadec6"
+   },
+   "flux_g_dered": {
+    "dtype": "<f4",
+    "bytes": 329844,
+    "sha256": "7254a7ec0c8564184407f755c494f34c30b4d4b9dafb121bc4b6e6b119290b91"
+   },
+   "flux_r_dered": {
+    "dtype": "<f4",
+    "bytes": 329844,
+    "sha256": "067ba8e84ed2d7890dd9ddd41c72a4445f6078a98e2310f58186316f4de4eea2"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/BGS_BRIGHT_NGC_clustering.dat.fits",
+  "version": "v1.5",
+  "file": "BGS_BRIGHT_NGC_clustering.dat.fits",
+  "bytes": 340464960,
+  "sha256": "04b86400761459a30592d52e86cb56cdd9457c1a6a3b8a310e31f517e9dfc5b1",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:33:10+00:00",
+  "rows": 2909876,
+  "reduced_dir": "data/desi/v1.5/BGS_BRIGHT_NGC_dat",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 23279136,
+    "sha256": "805f11c8b21a9961918520732c0dcd6ddba487ea27dffd6e24cb80a7861ea290"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 23279136,
+    "sha256": "f283df3d4cf0f403ac12da784aa5e150be3f67c93a73af91aba8b949912abbde"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 23279136,
+    "sha256": "9b18266c31581d5b67ad7dc3aeefe059be98c15b968e07c45c79c53b3b3b3e4f"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 11639632,
+    "sha256": "d8554c8611129a105a7aca705876862a8b3becd51cb74806a4c8fe805cdd653f"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 11639632,
+    "sha256": "e24b69ac8274e4a6970e56a82f167ae2f9f30bd4be249afdd63e2e4883f0bcd7"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 11639632,
+    "sha256": "0dcb3464468c27288d50e27de45c360f3ad4d0f187946b3fa6d19c0a7098a060"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 11639632,
+    "sha256": "b016a96e81c99d2a6609294731c55fd5491dcaa919789f3796174dcee14a3ba6"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 11639632,
+    "sha256": "70756888f1c66ab53a7a75dd05ae215224f8bd82f02d68e14772cbb6cff3035d"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 11639632,
+    "sha256": "9ed9dc6f1c45dd796327b24fb91fe528aaddb92781475a89238ff258efe3dc4d"
+   },
+   "NX": {
+    "dtype": "<f4",
+    "bytes": 11639632,
+    "sha256": "c17ad08f4da441c618b6d34b24c5703ebbca94e31f19422c48433ca3d28b1008"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 5819880,
+    "sha256": "82157a61350c61d718e8f9062efc36b5171b2da0b2ac0efa646cce70c3a436ee"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 2910004,
+    "sha256": "3cda17f9bf50debe9b83704aa8525eb3a3d431e2bf9514ee1876a4bf02393947"
+   },
+   "TARGETID": {
+    "dtype": "<i8",
+    "bytes": 23279136,
+    "sha256": "1e74097b7d438bc42bd724a2ee04d600a930c3feed8a83e87c9de4e533fd8c9b"
+   },
+   "flux_g_dered": {
+    "dtype": "<f4",
+    "bytes": 11639632,
+    "sha256": "4da613aaf3c30055a909f9f8383a3ae183f1377a58026ba5800e8b3d6dfc1c45"
+   },
+   "flux_r_dered": {
+    "dtype": "<f4",
+    "bytes": 11639632,
+    "sha256": "0e53d4bc8e6e1b1e7ce13b845d566f69605b16c77bd8f1063b09754861f1188c"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.2/LRG_SGC_clustering.dat.fits",
+  "version": "v1.2",
+  "file": "LRG_SGC_clustering.dat.fits",
+  "bytes": 74868480,
+  "sha256": "951bd34ea5e386eae14e97e9885195abd369b540d4fa3ebe397d4fe6b12f5c7f",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:33:30+00:00",
+  "rows": 662468,
+  "reduced_dir": "data/desi/v1.2/LRG_SGC_dat",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 5299872,
+    "sha256": "5fe75cab4f79afeea417960e5991718cf9620a7c3e5a07d323dd7f6412a912a0"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 5299872,
+    "sha256": "02567005eac6b88dc5017995670a4e9e290b9605b2c39923a5ea68e6457378d9"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 5299872,
+    "sha256": "211e4b7a242971519292937dc428ee59eabdbfb811022ee85afb13e396225096"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 2650000,
+    "sha256": "9994a9b0ef89cfe5d545cf05ff7ef27c9275925a14afac919d53d4fccbc898a6"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 2650000,
+    "sha256": "41bf3bd455f3bde4484435194f0619c2fa06e27ee38ca2f950cf0d3984642898"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 2650000,
+    "sha256": "bbc44b0c06954c845a5ed783aabd5dd5bfb904fd6f6bf2008d3cc1e9e802bb97"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 2650000,
+    "sha256": "d395f175460ef2fb8bac70159dd6dadf85c5ad602de0f6a80a3d3b2b834eccd6"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 2650000,
+    "sha256": "62ed8c2b4d7339dc16ebeabb677ebf16b9a3bc555b41a4ce75403a8077bece60"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 2650000,
+    "sha256": "118ebefd664d0bdb8fddad6ef2ed59ef5e1cf154c488d7d0659572629a48ad12"
+   },
+   "NX": {
+    "dtype": "<f4",
+    "bytes": 2650000,
+    "sha256": "6ebbd31e4fb51e0d279853e494ef31de426491fbd09db804846fc25c548bf678"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 1325064,
+    "sha256": "91d34b03ace4806fd5b81a3bd09383e9702433d4aa7d52a67586202a8d13960a"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 662596,
+    "sha256": "50fb0cac84c42d7c9d75802fcb8fa919ebf8ecbb3a8ee242de17d901c2e15441"
+   },
+   "TARGETID": {
+    "dtype": "<i8",
+    "bytes": 5299872,
+    "sha256": "1d28dc77c81f28ac1f450e376ce875df679be9c975b2e04ac1530903e95fef44"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.2/BGS_BRIGHT_NGC_clustering.dat.fits",
+  "version": "v1.2",
+  "file": "BGS_BRIGHT_NGC_clustering.dat.fits",
+  "bytes": 340450560,
+  "sha256": "c6cc7dd88aebdba54f28c1deba57e6736a33ac068caff8ea07b00f96a2cad138",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:33:33+00:00",
+  "rows": 2909746,
+  "reduced_dir": "data/desi/v1.2/BGS_BRIGHT_NGC_dat",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 23278096,
+    "sha256": "30215fb02554d74b4d68f5d22cdfba8805d30b226bbd1175151493c03e7bd03d"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 23278096,
+    "sha256": "c66033a15e75512c46a7ddac019ea150e7041a9b636fcced463183441baab17b"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 23278096,
+    "sha256": "6753050eac602a48670c768bbc98b5632aa75add58789be0b34edb7acf7dddfd"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 11639112,
+    "sha256": "82987804c553e381290ab365d87c49d21baa7c5f6228c2f8c276c80b8e135520"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 11639112,
+    "sha256": "10758121786bcfe194af8116b3c970a0f7288060df9b2908454c6dfb00b737c1"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 11639112,
+    "sha256": "8dc19990d3e7f341416ed885e5390d2182e81df0ecdfe52cb9af42101bcba966"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 11639112,
+    "sha256": "8dbd594b3a85b7e5b9cf1909087d2015986bd62af65b264e507d161745116227"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 11639112,
+    "sha256": "b12c98ca2c3ec38bb661ea69f5b86236e2fa0141d0db1c634e7f0444f6fbfca1"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 11639112,
+    "sha256": "53b204c520cf7c31bc39cc8538b5a6fd981dbaaaa750f93bc40b7378897f21cd"
+   },
+   "NX": {
+    "dtype": "<f4",
+    "bytes": 11639112,
+    "sha256": "e8eb7f90452fcffcdb97ce17178aef37f34fa64840676220a4161795712d05e4"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 5819620,
+    "sha256": "447c56c0fdfe5e6280c2126b017caca7aa2aa04f27aaacb79344149526c668c3"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 2909874,
+    "sha256": "393be5429b87fbd8f5b807321389c5ef6fd36cdb4ab79dd7969324fe973e3147"
+   },
+   "TARGETID": {
+    "dtype": "<i8",
+    "bytes": 23278096,
+    "sha256": "01499de9b69f749d38e034796ff990c790a372b4488533fa1564e3dd2a348f93"
+   },
+   "flux_g_dered": {
+    "dtype": "<f4",
+    "bytes": 11639112,
+    "sha256": "b65151d75577f701e5d88036d4640ada3fccb1ffdb75c8f341146baa82d50b71"
+   },
+   "flux_r_dered": {
+    "dtype": "<f4",
+    "bytes": 11639112,
+    "sha256": "5aa7d771c8c7a7c56e2a1631d8e4e825f6b231648ea188045da677902b78a9dc"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.2/LRG_NGC_clustering.dat.fits",
+  "version": "v1.2",
+  "file": "LRG_NGC_clustering.dat.fits",
+  "bytes": 166812480,
+  "sha256": "bb00c32668f0f4155996fb9d22483cf30805ba5f35c8198b19ce6bc51bcc5a65",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:33:35+00:00",
+  "rows": 1476136,
+  "reduced_dir": "data/desi/v1.2/LRG_NGC_dat",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 11809216,
+    "sha256": "e058f0b4c08f2f715b6670f9b8cb48f10dd09ee236698052e0dee0583933763d"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 11809216,
+    "sha256": "ef464472f79c97b68bf9ccb121742e44b7ee27fc89828ddbaf3862781f558810"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 11809216,
+    "sha256": "d083c31c94a1ff0ef98ea92c1fd8ee354a92330344dfe63376e89d1275b24d42"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 5904672,
+    "sha256": "74ed5958b3cfa50f9ba44453e776d0b5a21eb74f1abea33195f3908ee835fdeb"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 5904672,
+    "sha256": "1494aa4b535e858b05b84b721cd16230e6be3c094d320e7f936741bcdbb75518"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 5904672,
+    "sha256": "b21d23a2c28fcb37bfad72a923dbab3da831957b347c4d1bbd3c97637c8c744e"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 5904672,
+    "sha256": "768d8cfb867a547142a26633d4843e2a75451b1439a00abc7d69eb8edf0d5d5b"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 5904672,
+    "sha256": "572f76d65bc2fbcb48ccd7492f577e642da703b6c774c4139d43baffda7f93f2"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 5904672,
+    "sha256": "2c3fdc89281de36200c55fe9ad2533afc813eb33945ba5fc9dea036c6a49b410"
+   },
+   "NX": {
+    "dtype": "<f4",
+    "bytes": 5904672,
+    "sha256": "26880d72544a94755af4db9b0b345e0b1f9a02a96ba95ee9ffd04696718c6d41"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 2952400,
+    "sha256": "98ec0a5a8b3983a3c1c278280a6e00b5a7d197bb0e30b1ccf81476072595ba39"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 1476264,
+    "sha256": "656855aabb33042c5a58341b6d565e898b34592af91608955786d3f2ad46a715"
+   },
+   "TARGETID": {
+    "dtype": "<i8",
+    "bytes": 11809216,
+    "sha256": "5bc9d62ea1029122daae14d08b2a8a4c4f0bb910413ffcaf9300d88d72440028"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.2/BGS_BRIGHT_SGC_clustering.dat.fits",
+  "version": "v1.2",
+  "file": "BGS_BRIGHT_SGC_clustering.dat.fits",
+  "bytes": 122610240,
+  "sha256": "5ee13c45198b35ee745a2f182c5359c625d45672275cdf5ee3cf4ca1baeaf67c",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:33:41+00:00",
+  "rows": 1047863,
+  "reduced_dir": "data/desi/v1.2/BGS_BRIGHT_SGC_dat",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 8383032,
+    "sha256": "91b6b722a2b7cd154d193f8ab9cedcd9a96436c0d1e75a6950a938858d5e003a"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 8383032,
+    "sha256": "45adc983e7517cf7f861eadb3b08e46a54a8f33da359e04d8b33adce54eda045"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 8383032,
+    "sha256": "0e423f3e8d54176dc95769669c840fd5a6311d5da36f2b868071353279134d39"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 4191580,
+    "sha256": "0cf62cdc6402f781432aff6765359a5a6f767c2a4395479fe9291a26ec6b4b98"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 4191580,
+    "sha256": "55158b4ac56f13e173a49f4011ebcdc87bd502ec55fe6f3e9df2eba52d922365"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 4191580,
+    "sha256": "912228f7e3f499815c2f16fc3f73c85f4040e60ce79c3182b19a5ed11b295792"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 4191580,
+    "sha256": "9e8af649e5e278676e6a865ca8f07ec227a97176aa9d6fbdb69692fcf09deda9"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 4191580,
+    "sha256": "7600662f3b7ec67bdc3cefaf674ae33d9546fe9d80c3b6726573577e4d71da50"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 4191580,
+    "sha256": "c4d2c807876395c29e86541fd9f757b31321ee71d919ea0731614f0a0137fbe2"
+   },
+   "NX": {
+    "dtype": "<f4",
+    "bytes": 4191580,
+    "sha256": "2fd2b7f5ffb526d1a12052f45c54f00ee074776e9ab25b5f35a155ba782b7783"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 2095854,
+    "sha256": "e406ed9ff072dbe6000a040256fb6c93112b05e0431272a3b30db7f832c991fc"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 1047991,
+    "sha256": "2bc9560d02e14fddf73f3f2d71d73c4b02f0a9226f3a38f6d32b1ef1c8789844"
+   },
+   "TARGETID": {
+    "dtype": "<i8",
+    "bytes": 8383032,
+    "sha256": "8d92ce10e25796282c5f28e689007577ded70e30f9745e298478166044fb18a2"
+   },
+   "flux_g_dered": {
+    "dtype": "<f4",
+    "bytes": 4191580,
+    "sha256": "c1a080319b9e58886256906e6f760dc3404b1e4f787172749cb860eb1566490f"
+   },
+   "flux_r_dered": {
+    "dtype": "<f4",
+    "bytes": 4191580,
+    "sha256": "3030fd0604e37269025420ded9c7eb3e4925ebef0fd357997ec21517edc01c4b"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/BGS_BRIGHT_SGC_0_clustering.ran.fits",
+  "version": "v1.5",
+  "file": "BGS_BRIGHT_SGC_0_clustering.ran.fits",
+  "bytes": 679127040,
+  "sha256": "a37e2e5bb824f006a5d9f5d5771b8318252f429294a2ebe7e1ffcfbfd3e2a277",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:34:24+00:00",
+  "rows": 5432939,
+  "reduced_dir": "data/desi/v1.5/BGS_BRIGHT_SGC_ran0",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 43463640,
+    "sha256": "5182930196623f711ababc7b0c65ac661b290dea9ac5aa18c87fa292a5d79685"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 43463640,
+    "sha256": "5a3f22540d11839c9ddec2d7199156c11ad64ceba44512b0b61a73fc8057accc"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 43463640,
+    "sha256": "e362eb6bf2595fb5c202967170b7b26ff04a95c548c346da0dbde0dfc1e506ff"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 21731884,
+    "sha256": "ae50cf85dca009f1c83d0236c154726bc81c807101152a150ed2c44cae7fc854"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 21731884,
+    "sha256": "9ff297ba94825af1d41b8fd46932d75f19c3851c52d1d50a0deeb93c5d436c3c"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 21731884,
+    "sha256": "7c2c8906365467b19295a85ede41e472f9d73604e921855b7ca7f2a378dac637"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 21731884,
+    "sha256": "d568271a94b92fad4db660da00df3a977227cb206734f148acedcd272befdaeb"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 21731884,
+    "sha256": "9c89c1ebec77d03bd44124807ab42a453484aecae8aba236900767e97929c3f7"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 21731884,
+    "sha256": "613f14abc28b084827dabc4c2aecc43bb5a917e5a24c556dfcd4b640519d35b6"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 10866006,
+    "sha256": "b6674e404e05e2c4c2096a10d3f794afa2c62891a2714c86ee404e68380e694d"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 5433067,
+    "sha256": "a332955365152475b7b94d4575ff977f3a36b3fb04c488660308b64454b5616e"
+   },
+   "flux_g_dered": {
+    "dtype": "<f4",
+    "bytes": 21731884,
+    "sha256": "dd3bbc969b9cf4ec304878eb473626e3904effce63ddddc2e53cb0046cec255f"
+   },
+   "flux_r_dered": {
+    "dtype": "<f4",
+    "bytes": 21731884,
+    "sha256": "f8d0cf729d499c7461f83ab9951203919c49ece3772fa2ed666e656851ffdd91"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/LRG_SGC_0_clustering.ran.fits",
+  "version": "v1.5",
+  "file": "LRG_SGC_0_clustering.ran.fits",
+  "bytes": 520781760,
+  "sha256": "70821a9609c4f825fecd6c45f6ede3b95bc309103e7ca580231b212a27e2592e",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:35:19+00:00",
+  "rows": 4959721,
+  "reduced_dir": "data/desi/v1.5/LRG_SGC_ran0",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 39677896,
+    "sha256": "2b81ef669bdcd100630657ed8d58f7cd321554b90f57e040ba51e18ef89ea1b0"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 39677896,
+    "sha256": "97a8975736d4c9558fcf84de4c56f10684359470ac17bea17ec6b7b8936123e9"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 39677896,
+    "sha256": "441efed417da061c75cb7a62de37076bad8c208fc7b89c8d2536ef6b7676daec"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 19839012,
+    "sha256": "db3a0f11ae3755ea447fcf3d7713f32ebc4946a18d4397500b6f038d8bde71a5"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 19839012,
+    "sha256": "ca7b8881b62d730228a721def754d8cf79e203b8b02808fcdc7dc3369bcadebb"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 19839012,
+    "sha256": "3ff0b64e4ade6ee089e8c02a96e9863e2243739228531156664e1eca52c390e3"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 19839012,
+    "sha256": "f73d388018a0eaa0e520acce5f9873bbdcc408c147329852f1e1291b9f0a444f"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 19839012,
+    "sha256": "b9568fdd37ca4dbe2fe9397de6ec245617d22258d24ae95b17e82ba28b84694e"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 19839012,
+    "sha256": "2c3c1f691ba7023443268484c32ad49b757920fcfd7c2fc3c3ac71be5299d500"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 9919570,
+    "sha256": "4dc91c4d9b58e841b9cf32bc285e24a66e7f0b921d7fc125bb6cd5f6bf707f0c"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 4959849,
+    "sha256": "ed1a0e0e2f340e90dcbab34a2cf51a10f4d4e27838dff4e52c69e669157d1fcd"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/BGS_BRIGHT-21.5_SGC_0_clustering.ran.fits",
+  "version": "v1.5",
+  "file": "BGS_BRIGHT-21.5_SGC_0_clustering.ran.fits",
+  "bytes": 679127040,
+  "sha256": "32757814469155ae4f399e2d0ae4af95fd6599b0804961de84648f6b116b71d4",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:35:20+00:00",
+  "rows": 5432939,
+  "reduced_dir": "data/desi/v1.5/BGS_BRIGHT-21.5_SGC_ran0",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 43463640,
+    "sha256": "5182930196623f711ababc7b0c65ac661b290dea9ac5aa18c87fa292a5d79685",
+    "shared_with": "data/desi/v1.5/BGS_BRIGHT_SGC_ran0"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 43463640,
+    "sha256": "5a3f22540d11839c9ddec2d7199156c11ad64ceba44512b0b61a73fc8057accc",
+    "shared_with": "data/desi/v1.5/BGS_BRIGHT_SGC_ran0"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 43463640,
+    "sha256": "ff03eb452579323211bcca231c5be3898273a1316eeb2a7fa63943dc2546c93c"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 21731884,
+    "sha256": "287a65e1560023102554240e4e37b2556bd9248e41efd59887889de793cd6359"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 21731884,
+    "sha256": "29480bb55593722be987c01cb8e69092f62dd5265f6acf3776df05685151c791"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 10866006,
+    "sha256": "b6674e404e05e2c4c2096a10d3f794afa2c62891a2714c86ee404e68380e694d",
+    "shared_with": "data/desi/v1.5/BGS_BRIGHT_SGC_ran0"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/LRG_NGC_0_clustering.ran.fits",
+  "version": "v1.5",
+  "file": "LRG_NGC_0_clustering.ran.fits",
+  "bytes": 985916160,
+  "sha256": "f80aaa1bd48f2695c07cbccd480065f74e8e393e6a9e93b209af42419749e2bd",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:35:48+00:00",
+  "rows": 9389588,
+  "reduced_dir": "data/desi/v1.5/LRG_NGC_ran0",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 75116832,
+    "sha256": "67f8e09a9704d3a65ba67abe0140008ee97bd3942cbd19f40fe5039ef9c017c2"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 75116832,
+    "sha256": "7e235c1e3677b3a1d992307463e43c00a8d14597710c2f28dd74bc1a23fc1477"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 75116832,
+    "sha256": "ded6bddc21ad95a8f611750fdf1e7e8b1577ba95566c74aa87db285d9ceb4ab1"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 37558480,
+    "sha256": "66c2aa08614b38a04d57818a192a300f8646da6799fb7fbd0c1ad4be1397d378"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 37558480,
+    "sha256": "6a8fbd75ddedf82de6757cbe0533226a9ff52b8f3b5dab7997be211e4911603e"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 37558480,
+    "sha256": "8d88a1eae13c119d3505cf9319a05e248d7c8e5e8585e3d4b13a786d89abdd29"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 37558480,
+    "sha256": "dfa5814a437e625510f5a8fdd9590207a7a2995ce4d86ea53cbafa04a67ca5af"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 37558480,
+    "sha256": "40e1457351b500dda77987355ece37242a384ee7a2e66be569495e3e588b466f"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 37558480,
+    "sha256": "fb35f5ffd585971e47aad12765c9a2730434290e8f9867904ead199b34d9a190"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 18779304,
+    "sha256": "a3123d4d00e8a4a99ed4d53c0b0bcace76ccfeb84860c1e7fd17c092d801900c"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 9389716,
+    "sha256": "b4da86fadc53f6d9c1a1cacb0978483a792b4f3672875758153ef61de8b11246"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/BGS_BRIGHT-21.5_NGC_0_clustering.ran.fits",
+  "version": "v1.5",
+  "file": "BGS_BRIGHT-21.5_NGC_0_clustering.ran.fits",
+  "bytes": 1656118080,
+  "sha256": "28eeada4fd38568a9744b30b82086ca962811cb389f30b58d538f12124e017f7",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:37:31+00:00",
+  "rows": 13248857,
+  "reduced_dir": "data/desi/v1.5/BGS_BRIGHT-21.5_NGC_ran0",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 105990984,
+    "sha256": "559abe09fcda3c2d8d654ba9def936dedcac80277a8207dba0854d3489e678aa",
+    "shared_with": "data/desi/v1.5/BGS_BRIGHT_NGC_ran0"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 105990984,
+    "sha256": "6d3ab6ea7a66cb9222963e3611ca714e1b3f404f1d466f19f78604edd6e275b7",
+    "shared_with": "data/desi/v1.5/BGS_BRIGHT_NGC_ran0"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 105990984,
+    "sha256": "e8c90dcde177a6233052ee688c23a18b3e4e2ae204554d6d6fbfaa89b6a5f0ee"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 52995556,
+    "sha256": "ca2d585fd1b4488bdeef2302682953bdc3d10b094e7bfe442aa45d6a15931d60"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 52995556,
+    "sha256": "904493658fdf25dea3d3f885a39751bef23ff38c79f8449df79f139d070fc358"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 26497842,
+    "sha256": "8e6b5ec0df1bfa78bc62cc65559e4024296618eaa9f41433d29d138428675677",
+    "shared_with": "data/desi/v1.5/BGS_BRIGHT_NGC_ran0"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/BGS_BRIGHT_NGC_0_clustering.ran.fits",
+  "version": "v1.5",
+  "file": "BGS_BRIGHT_NGC_0_clustering.ran.fits",
+  "bytes": 1656118080,
+  "sha256": "7b2cb1f342f248bb4009faa0b1b411d6eecc1f17d297ce2bf2bee28d7fa5862c",
+  "sha256_matches_desi_list": true,
+  "retrieved": "2026-12-28T09:39:20+00:00",
+  "rows": 13248857,
+  "reduced_dir": "data/desi/v1.5/BGS_BRIGHT_NGC_ran0",
+  "reduced_columns": {
+   "RA": {
+    "dtype": "<f8",
+    "bytes": 105990984,
+    "sha256": "559abe09fcda3c2d8d654ba9def936dedcac80277a8207dba0854d3489e678aa"
+   },
+   "DEC": {
+    "dtype": "<f8",
+    "bytes": 105990984,
+    "sha256": "6d3ab6ea7a66cb9222963e3611ca714e1b3f404f1d466f19f78604edd6e275b7"
+   },
+   "Z": {
+    "dtype": "<f8",
+    "bytes": 105990984,
+    "sha256": "c0af842a2308620def620375904bce2743ea7b261aef5d1a939e8c4e930b8c25"
+   },
+   "WEIGHT": {
+    "dtype": "<f4",
+    "bytes": 52995556,
+    "sha256": "85f74de04299d0da798feab59d7f48fe0dc8be24a6fcc2d4e42639db0e156398"
+   },
+   "WEIGHT_FKP": {
+    "dtype": "<f4",
+    "bytes": 52995556,
+    "sha256": "1fb6e242f5c5e955b088d405fa2c23eb72ca8e9124271b6988a2fcd6aecfb8d3"
+   },
+   "WEIGHT_COMP": {
+    "dtype": "<f4",
+    "bytes": 52995556,
+    "sha256": "b7b87a15717c8fc206ea7a02bba4ac93b9d1ad348b8a65e34c237628533e5108"
+   },
+   "WEIGHT_SYS": {
+    "dtype": "<f4",
+    "bytes": 52995556,
+    "sha256": "bce2f16f2b9e97b4e3712e0211b001a31330e8d3a6bfdb674318d15a8bffabfc"
+   },
+   "WEIGHT_ZFAIL": {
+    "dtype": "<f4",
+    "bytes": 52995556,
+    "sha256": "20fb9e778debfcc02c5ca14f364a623b13be8c7f916ff103ed116c25326e42e1"
+   },
+   "FRAC_TLOBS_TILES": {
+    "dtype": "<f4",
+    "bytes": 52995556,
+    "sha256": "21bf7315a96d0e89d13e9a3ea9d11da3d7b26a190c6568750b0a006a07e37b60"
+   },
+   "NTILE": {
+    "dtype": "<i2",
+    "bytes": 26497842,
+    "sha256": "8e6b5ec0df1bfa78bc62cc65559e4024296618eaa9f41433d29d138428675677"
+   },
+   "PHOTSYS": {
+    "dtype": "S1",
+    "bytes": 13248985,
+    "sha256": "cc7d34b4ec9f00a168d9b21b73e2f05107cb4efcd387d7cc4f8c24dc7dafd4e3"
+   },
+   "flux_g_dered": {
+    "dtype": "<f4",
+    "bytes": 52995556,
+    "sha256": "e94ca07aa29e3091c2a9a98ba8edc1e3b169c33caf35ae094fc64da1d830eead"
+   },
+   "flux_r_dered": {
+    "dtype": "<f4",
+    "bytes": 52995556,
+    "sha256": "a55640449ca8de44eef02c07e49c95332371b5caee2d497a603ca16f5c39e2b2"
+   }
+  },
+  "reduced_verified": true,
+  "raw_deleted": true
+ }
+]

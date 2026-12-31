@@ -1,0 +1,55 @@
+{
+ "part": "fractal_centre",
+ "seconds": 92.8,
+ "passed": true,
+ "checks": [
+  {
+   "test": "fractal_centre gamma K1, pooled",
+   "got": 0.7525409453287795,
+   "exact": 0.7584192234384994,
+   "tol": 0.05,
+   "ok": true,
+   "median": 0.7631127039227102,
+   "cubes": 120,
+   "scatter": 0.054268760690832266,
+   "exact_is": "three-point, observer in the set",
+   "unconditioned": 0.7873073781262538
+  },
+  {
+   "test": "fractal_centre gamma K2, pooled",
+   "got": 0.7367399144530388,
+   "exact": 0.7503827308972224,
+   "tol": 0.05,
+   "ok": true,
+   "median": 0.7580251990151594,
+   "cubes": 120,
+   "scatter": 0.09183486105753917,
+   "exact_is": "three-point, observer in the set",
+   "unconditioned": 0.7951906581722069
+  },
+  {
+   "test": "fractal_centre gamma K3, pooled",
+   "got": 0.7106411118977303,
+   "exact": 0.7326894879511108,
+   "tol": 0.05,
+   "ok": true,
+   "median": 0.7370151445880071,
+   "cubes": 120,
+   "scatter": 0.12273764270439724,
+   "exact_is": "three-point, observer in the set",
+   "unconditioned": 0.7952209907164568
+  },
+  {
+   "test": "fractal_centre gamma K4, pooled",
+   "got": 0.6952683002037623,
+   "exact": 0.7124498662678923,
+   "tol": 0.05,
+   "ok": true,
+   "median": 0.7260848460095254,
+   "cubes": 120,
+   "scatter": 0.14457667272505836,
+   "exact_is": "three-point, observer in the set",
+   "unconditioned": 0.7942318301345772
+  }
+ ]
+}

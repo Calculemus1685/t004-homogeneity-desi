@@ -1,0 +1,106 @@
+{
+ "part": "box",
+ "seconds": 99.3,
+ "passed": true,
+ "checks": [
+  {
+   "test": "full spheres/volume gamma K1",
+   "got": -4.312508456924812e-05,
+   "exact": 0.0,
+   "tol": 0.01,
+   "ok": true
+  },
+  {
+   "test": "random-corrected, centre not counted, gamma K1",
+   "got": 0.015099526600504669,
+   "exact": 0.015121936627928318,
+   "tol": 0.01,
+   "ok": true,
+   "note": "exact = E[1/random count] with 10x randoms, first order"
+  },
+  {
+   "test": "random-corrected, centre counted, gamma K1",
+   "got": 0.16077125568882128,
+   "exact": 0.15652780286658982,
+   "tol": 0.01,
+   "ok": true,
+   "note": "exact includes the centre: 1/(n V)"
+  },
+  {
+   "test": "full spheres/volume gamma K2",
+   "got": 0.0006110101906446587,
+   "exact": 0.0,
+   "tol": 0.01,
+   "ok": true
+  },
+  {
+   "test": "random-corrected, centre not counted, gamma K2",
+   "got": 0.0010867439075466375,
+   "exact": 0.0015347877869632712,
+   "tol": 0.01,
+   "ok": true,
+   "note": "exact = E[1/random count] with 10x randoms, first order"
+  },
+  {
+   "test": "random-corrected, centre counted, gamma K2",
+   "got": 0.01741852424064173,
+   "exact": 0.01680117502736614,
+   "tol": 0.01,
+   "ok": true,
+   "note": "exact includes the centre: 1/(n V)"
+  },
+  {
+   "test": "full spheres/volume gamma K3",
+   "got": 0.0001811772609178558,
+   "exact": 0.0,
+   "tol": 0.01,
+   "ok": true
+  },
+  {
+   "test": "random-corrected, centre not counted, gamma K3",
+   "got": -5.0108555530760914e-05,
+   "exact": 0.00045040265807550753,
+   "tol": 0.01,
+   "ok": true,
+   "note": "exact = E[1/random count] with 10x randoms, first order"
+  },
+  {
+   "test": "random-corrected, centre counted, gamma K3",
+   "got": 0.004927954818504534,
+   "exact": 0.004947897610330167,
+   "tol": 0.01,
+   "ok": true,
+   "note": "exact includes the centre: 1/(n V)"
+  },
+  {
+   "test": "full spheres/volume gamma K4",
+   "got": 0.00027537702097651885,
+   "exact": 0.0,
+   "tol": 0.01,
+   "ok": true
+  },
+  {
+   "test": "random-corrected, centre not counted, gamma K4",
+   "got": -2.6420292406737313e-05,
+   "exact": 0.00017510735296590136,
+   "tol": 0.01,
+   "ok": true,
+   "note": "exact = E[1/random count] with 10x randoms, first order"
+  },
+  {
+   "test": "random-corrected, centre counted, gamma K4",
+   "got": 0.0019823809779908985,
+   "exact": 0.0019251961788961148,
+   "tol": 0.01,
+   "ok": true,
+   "note": "exact includes the centre: 1/(n V)"
+  },
+  {
+   "test": "full spheres/volume, density at 100 over truth",
+   "got": 1.000257129755571,
+   "exact": 1.0,
+   "tol": 0.01,
+   "ok": true
+  }
+ ]
+}

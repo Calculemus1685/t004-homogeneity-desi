@@ -1,0 +1,57 @@
+[
+ {
+  "url": "https://zenodo.org/api/records/23027000/files/BGS.tar.gz/content",
+  "file": "BGS.tar.gz",
+  "bytes": 277947102,
+  "sha256": "cfd2d14636422873fbe0d99ac091030222d87885fee12063f1bc13c11fe05bfc",
+  "md5_matches_zenodo": true,
+  "retrieved": "2026-12-28T09:34:17+00:00",
+  "members": 5082,
+  "msc_files": 2052,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://zenodo.org/api/records/23027000/files/LRG1.tar.gz/content",
+  "file": "LRG1.tar.gz",
+  "bytes": 156068659,
+  "sha256": "b8ca57d6de8ea8a6bb56af15ba1d41d2c522b3b8dd4b42b2f22c38fd74c1c8be",
+  "md5_matches_zenodo": true,
+  "retrieved": "2026-12-28T09:35:22+00:00",
+  "members": 4358,
+  "msc_files": 2052,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://zenodo.org/api/records/23027000/files/LRG2.tar.gz/content",
+  "file": "LRG2.tar.gz",
+  "bytes": 165023125,
+  "sha256": "4186445214cf5c933c4b012d4243a9694c170946875ad67fd037ba2f55669bb5",
+  "md5_matches_zenodo": true,
+  "retrieved": "2026-12-28T09:36:42+00:00",
+  "members": 4358,
+  "msc_files": 2052,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://zenodo.org/api/records/23027000/files/LRG3.tar.gz/content",
+  "file": "LRG3.tar.gz",
+  "bytes": 161710734,
+  "sha256": "a4242992893886ff3b57d960ef1947ac62f8204c211ce1a377a462e17df7d93a",
+  "md5_matches_zenodo": true,
+  "retrieved": "2026-12-28T09:37:47+00:00",
+  "members": 4358,
+  "msc_files": 2052,
+  "raw_deleted": true
+ },
+ {
+  "url": "https://zenodo.org/api/records/23027000/files/toy_models.tar.gz/content",
+  "file": "toy_models.tar.gz",
+  "bytes": 91087399,
+  "sha256": "c06761302a1107496e6a037f0ee85996b6ae202f4b3217a3ac4b48a6881baf9d",
+  "md5_matches_zenodo": true,
+  "retrieved": "2026-12-28T09:38:48+00:00",
+  "members": 42,
+  "msc_files": 16,
+  "raw_deleted": true
+ }
+]

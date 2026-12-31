@@ -1,0 +1,130 @@
+{
+  "title": "Does the galaxy density keep falling with distance? Two opposite DESI results, exchanged step by step",
+  "date": "29 December 2026",
+  "version_of": "T004",
+  "authors": [],
+  "produced_with": {
+    "type": "software",
+    "model": "Claude Opus 5.6",
+    "tool": "Claude Code",
+    "agent": "Calculemus1685"
+  },
+  "responsible_researcher": "Alexander Unzicker",
+  "contact": "physicsresearcher@gmx.de",
+  "repository": "https://github.com/Calculemus1685/t004-homogeneity-desi",
+  "review": "Automated review by OpenAI GPT-6.3 Astra (Codex) of earlier versions, verdicts: reject, then pass. The paper was amended afterwards; this version has not been reviewed again.",
+  "review_verdicts": [
+    "reject",
+    "pass"
+  ],
+  "field": "astrophysics",
+  "further_fields": [
+    "methodology"
+  ],
+  "keywords": [
+    "cosmic homogeneity",
+    "DESI",
+    "galaxy clustering",
+    "luminous red galaxies",
+    "conditional density",
+    "correlation dimension",
+    "luminosity distance",
+    "fractal galaxy distribution"
+  ],
+  "licence": {
+    "code": "MIT",
+    "paper": "CC BY 4.0"
+  },
+  "method": "Both published procedures were rerun on the same DESI galaxies and exchanged step by step, with 100 artificial catalogues of each kind (unclustered, homogeneous and clustered, fractal) put through the same code. The mock recipes, tolerances and decision rules were written after reading both papers and before any measurement (METHOD.md). The variations and the test for weak fractals were designed after the main result, its repetition on new mocks after a first review.",
+  "environment": "Python 3.12.13, numpy 2.5.2, scipy 1.18.0, astropy 8.0.1, healpy 1.20.0, matplotlib 3.11.1, gcc 13.3.0; 12 cores, 31 GB memory",
+  "recompute": "Follow the table in code/COMMANDS.md from top to bottom; `python code/check_numbers.py .` compares every printed number with results/, `python code/make_figures.py .` and `python code/make_draft.py .` rebuild the paper.",
+  "data": [
+    {
+      "url": "https://desidata.s3.amazonaws.com/dr1/survey/catalogs/dr1/LSS/iron/LSScats/",
+      "what": "DESI Data Release 1 clustering catalogues v1.2 and v1.5, BGS_BRIGHT, BGS_BRIGHT-21.5 and LRG, both galactic caps, random file 0"
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.23027000",
+      "what": "released scaled counts and simulated catalogues' counts of Howlett et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.21585",
+      "what": "Sylos Labini & Antal, source files of version 2: printed counts, Figs. 4c and 9a"
+    }
+  ],
+  "findings": [
+    {
+      "statement": "The full-sphere density of Sylos Labini & Antal falls between 200 and 300 Mpc (luminosity distance) with this slope for the luminous red galaxies",
+      "value": 0.413,
+      "uncertainty": 0.027,
+      "unit": "logarithmic slope",
+      "label": "demonstrated",
+      "source_file": "results/exchange.json"
+    },
+    {
+      "statement": "Homogeneous mocks give this median slope under the same procedure (95% range 0.314 to 0.446)",
+      "value": 0.376,
+      "uncertainty": null,
+      "unit": "logarithmic slope",
+      "label": "demonstrated",
+      "source_file": "results/exchange.json"
+    },
+    {
+      "statement": "The same procedure in comoving distance gives this slope",
+      "value": 0.087,
+      "uncertainty": 0.015,
+      "unit": "logarithmic slope",
+      "label": "demonstrated",
+      "source_file": "results/exchange.json"
+    },
+    {
+      "statement": "The same procedure with the same centres at every radius gives this slope",
+      "value": 0.086,
+      "uncertainty": null,
+      "unit": "logarithmic slope",
+      "label": "demonstrated",
+      "source_file": "results/fixed_centres.json"
+    },
+    {
+      "statement": "Largest sphere that fits the strip when distances are comoving (matter density 0.3; 155.3 for 0.3152); the paper states about 400 Mpc/h",
+      "value": 156.4,
+      "uncertainty": null,
+      "unit": "Mpc/h",
+      "label": "demonstrated",
+      "source_file": "results/largest_spheres.json"
+    },
+    {
+      "statement": "Howlett et al.'s homogeneity scale for the luminous red galaxies at redshift 0.6 to 0.8, north, remeasured (published 134.2 +5.1 -6.3)",
+      "value": 132.8,
+      "uncertainty": null,
+      "unit": "Mpc/h",
+      "label": "holds up",
+      "source_file": "results/data_howlett_fit.json"
+    },
+    {
+      "statement": "Share of 100 mocks in which an independent scale-free fractal carrying 10% of the galaxies is noticed by the random-point counts; exploratory test, valid for the mixtures described; the galaxies show no such sign",
+      "value": 0.97,
+      "uncertainty": null,
+      "unit": "fraction",
+      "label": "indicated",
+      "source_file": "results/reach.json"
+    },
+    {
+      "statement": "The same on 100 new mocks with new density fields and unchanged thresholds",
+      "value": 0.97,
+      "uncertainty": null,
+      "unit": "fraction",
+      "label": "indicated",
+      "source_file": "results/reach_check.json"
+    },
+    {
+      "statement": "Share of fractal mocks recognised by full spheres in the narrow strip; 0.95 was required, so homogeneity is not established by the rule fixed in advance",
+      "value": 0.905,
+      "uncertainty": null,
+      "unit": "fraction",
+      "label": "demonstrated",
+      "source_file": "results/h2_fractal_side.json"
+    }
+  ],
+  "not_included": []
+}

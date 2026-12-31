@@ -1,0 +1,31 @@
+{
+ "part": "observer",
+ "seconds": 96.7,
+ "passed": true,
+ "checks": [
+  {
+   "test": "density around the observer, slope 20-80",
+   "got": 0.7880055295094356,
+   "exact": 0.7899804056923156,
+   "tol": 0.05,
+   "ok": true,
+   "stderr": 0.0068472947321990595
+  },
+  {
+   "test": "density around the observer, slope 50-150",
+   "got": 0.8045247899447318,
+   "exact": 0.7949288743229089,
+   "tol": 0.05,
+   "ok": true,
+   "stderr": 0.0075893902066353405
+  },
+  {
+   "test": "density around the observer, slope 80-245",
+   "got": 0.7947478505641582,
+   "exact": 0.7934539903954911,
+   "tol": 0.05,
+   "ok": true,
+   "stderr": 0.006354043383470216
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+# id | value as printed | expression on results/*.json (helpers in code/check_numbers.py)
+# --- phase 1: which samples and coordinates
+cutoff_LRG_dL | 402.3 | R["geometry_check"]["cutoff"]["LRG"]["dL_Mpc"]
+cutoff_LRG_com_h | 156.4 | R["geometry_check"]["cutoff"]["LRG"]["dC_Mpc"]*.7
+cutoff_VL5_dL | 117.0 | R["geometry_check"]["cutoff"]["VL5"]["dL_Mpc"]
+VL5_total_found | 845585 | R["sample_identification3"]["v1.2 dL Mpc VL5"]["found"][0]
+half_R25 | 206391 | R["lrg_half"]["found"]["v1.2 even rows"][0]
+half_R3 | 61217 | R["lrg_half"]["found"]["v1.2 even rows"][1]
+half_R7 | 19722 | R["lrg_half"]["found"]["v1.2 even rows"][2]
+# --- phase 3: reproduction
+S_even_small | 0.896 | R["data_slb"]["LRG"]["even"]["slope"]["small"]
+S_even_J1 | 0.490 | R["data_slb"]["LRG"]["even"]["slope"]["J1"]
+S_even_J2 | 0.267 | R["data_slb"]["LRG"]["even"]["slope"]["J2"]
+S_even_J3 | 0.405 | R["data_slb"]["LRG"]["even"]["slope"]["J3"]
+S_even_wide | 0.326 | R["data_slb"]["LRG"]["even"]["slope"]["wide"]
+S_N | 122165 | R["data_slb"]["LRG"]["even"]["N"]
+S_max_dev_20_300 | 0.017 | max(abs(a/b-1) for r, a, b in zip(R["data_slb"]["LRG"]["r"], R["data_slb"]["LRG"]["even"]["n"], R["data_slb"]["LRG"]["fig_n"]) if 20 <= r <= 300)
+H_dev_LRG2 | 0.0017 | HW("LRG2_NGC")["max_abs_diff_40_160"]
+H_dev_BGS | 0.0018 | HW("BGS_NGC")["max_abs_diff_40_160"]
+H_dev_LRG3N | 0.0037 | HW("LRG3_NGC")["max_abs_diff_40_160"]
+H_dev_LRG3S | 0.0039 | HW("LRG3_SGC")["max_abs_diff_40_160"]
+RH_BGS_NGC | 133.0 | R["data_howlett_fit"]["BGS_NGC"]["R_H"]
+RH_BGS_SGC | 129.4 | R["data_howlett_fit"]["BGS_SGC"]["R_H"]
+RH_LRG1_NGC | 130.0 | R["data_howlett_fit"]["LRG1_NGC"]["R_H"]
+RH_LRG1_SGC | 136.9 | R["data_howlett_fit"]["LRG1_SGC"]["R_H"]
+RH_LRG2_NGC | 132.8 | R["data_howlett_fit"]["LRG2_NGC"]["R_H"]
+RH_LRG2_SGC | 142.4 | R["data_howlett_fit"]["LRG2_SGC"]["R_H"]
+RH_LRG3_NGC | 132.9 | R["data_howlett_fit"]["LRG3_NGC"]["R_H"]
+RH_LRG3_SGC | 132.3 | R["data_howlett_fit"]["LRG3_SGC"]["R_H"]
+RH_BGS_seed2 | 135.1 | R["data_howlett_fit"]["BGS_NGC_seed2"]["R_H"]
+# --- phase 2: artificial catalogues
+a_S_J2 | 0.085 | rec("LRG_NGC", "a", "S", "J2")
+a_S_J3 | 0.323 | rec("LRG_NGC", "a", "S", "J3")
+b_S_J2 | 0.274 | rec("LRG_NGC", "b", "S", "J2")
+b_S_J3 | 0.379 | rec("LRG_NGC", "b", "S", "J3")
+c_H_K3_LRG1 | 0.805 | rec("LRG_NGC", "c", "Hs_LRG1", "K3")
+c_H_K3_LRG2 | 0.797 | rec("LRG_NGC", "c", "Hs_LRG2", "K3")
+a_H_K1_centre | 0.157 | rec("LRG_NGC", "a", "Hs_LRG1", "K1")
+RH_mock_LRG1 | 134.0 | cross("LRG_NGC", "b", "Hs_LRG1", "median")
+RH_mock_LRG2 | 134.5 | cross("LRG_NGC", "b", "Hs_LRG2", "median")
+RH_mock_BGS | 136.2 | cross("BGS215_NGC", "b", "Hs_BGS", "median")
+fractal_called_hom_LRG1 | 0.01 | cross("LRG_NGC", "c", "Hs_LRG1", "fraction_below_160")
+fractal_called_hom_LRG2 | 0.00 | cross("LRG_NGC", "c", "Hs_LRG2", "fraction_below_160")
+H2_fractal_half | 0.905 | R["h2_fractal_side"]["counts"]["c_FRs"]["fraction"]
+H2_fractal_n | 84 | R["h2_fractal_side"]["counts"]["c_FRs"]["n"]
+H2_fractal_ok | 76 | R["h2_fractal_side"]["counts"]["c_FRs"]["at_least_0_4"]
+fractals_H_above_04 | 198 | R["h2_fractal_side"]["counts"]["c_Hs_LRG1"]["at_least_0_4"]+R["h2_fractal_side"]["counts"]["c_Hs_LRG2"]["at_least_0_4"]
+# --- phase 4: mechanism
+S_J3 | 0.413 | data("LRG_NGC", "J3", "dl/full/V")
+S_J2 | 0.274 | data("LRG_NGC", "J2", "dl/full/V")
+S_J3_err | 0.027 | jk("LRG_NGC", "J3", "dl/full/V")
+S_J3_a | 0.321 | mock("LRG_NGC", "J3", "dl/full/V", "a")
+S_J3_b | 0.376 | mock("LRG_NGC", "J3", "dl/full/V", "b")
+S_J3_b_lo | 0.314 | mock("LRG_NGC", "J3", "dl/full/V", "b", 0)
+S_J3_b_hi | 0.446 | mock("LRG_NGC", "J3", "dl/full/V", "b", 2)
+Scom_J3 | 0.087 | data("LRG_NGC", "J3", "com/full/V")
+Scom_J3_b_hi | 0.088 | mock("LRG_NGC", "J3", "com/full/V", "b", 2)
+Scom_J2 | 0.181 | data("LRG_NGC", "J2", "com/full/V")
+S_nz_J3 | 0.073 | data("LRG_NGC", "J3", "dl/full/nz")
+S_uCOM_J3 | 0.106 | data("LRG_NGC", "J3", "dl/full/uCOM")
+S_any_J3 | 0.303 | data("LRG_NGC", "J3", "dl/any/V")
+H_J3 | 0.068 | data("LRG_NGC", "J3", H0)
+H_J2 | 0.207 | data("LRG_NGC", "J2", H0)
+H_J3_b | 0.065 | mock("LRG_NGC", "J3", H0, "b")
+S_fixed_J3 | 0.086 | R["fixed_centres"]["data"]["fixed"]["gamma"]["J3"]
+S_fixed_J2 | 0.182 | R["fixed_centres"]["data"]["fixed"]["gamma"]["J2"]
+uni_moving_J3 | 0.289 | R["fixed_centres"]["uniform"]["moving"]["gamma"]["J3"]
+uni_fixed_J3 | 0.000 | R["fixed_centres"]["uniform"]["fixed"]["gamma"]["J3"]
+centres_fixed | 17957 | R["fixed_centres"]["data"]["fixed"]["centres"][0]
+zmean_50 | 0.631 | R["fixed_centres"]["data"]["moving"]["mean_z"][1]
+zmean_300 | 0.704 | R["fixed_centres"]["data"]["moving"]["mean_z"][26]
+LRG_ncom_ratio | 1.05 | R["radial_density"]["LRG"]["cap"]["last_over_first_com"]
+LRG_ndl_ratio | 0.45 | R["radial_density"]["LRG"]["cap"]["last_over_first_dl"]
+VL5_ncom_ratio | 2.11 | R["radial_density"]["VL5"]["cap"]["last_over_first_com"]
+VL5_S_J1 | 0.163 | data("VL5_R25", "J1", "dl/full/V")
+VL5_S_J1_lo | 0.112 | mock("VL5_R25", "J1", "dl/full/V", "b", 0)
+VL5_S_J1_hi | 0.319 | mock("VL5_R25", "J1", "dl/full/V", "b", 2)
+VL5_A | 1.19 | R["vl5_cap"]["amplitude"]["A"]
+H1_J2_explained | 1.03 | X["rules"]["H1"]["parts"]["J2"]["explained_fraction"]
+H1_J3_explained | 0.94 | X["rules"]["H1"]["parts"]["J3"]["explained_fraction"]
+H2_K3 | 0.074 | X["rules"]["H2"]["data_K3"]
+H2_K3_hi | 0.081 | X["rules"]["H2"]["mock_b"][2]
+I2_combinations | 8 | X["rules"]["I2"]["combinations_examined"]
+I2_LRG1_K3 | 0.060 | X["rules"]["I2"]["entries"][0]["data"]
+I2_LRG2_K3 | 0.063 | X["rules"]["I2"]["entries"][2]["data"]
+I2_BGS_K3 | 0.061 | X["rules"]["I2"]["entries"][4]["data"]
+naive_50 | 4.3 | X["calibration"]["LRG_NGC_b n(r): scatter over standard error of spheres"]["50"]
+naive_300 | 15.8 | X["calibration"]["LRG_NGC_b n(r): scatter over standard error of spheres"]["300"]
+LRG_entries | 117 | outside("LRG_NGC")[0]
+LRG_entries_outside | 22 | outside("LRG_NGC")[1]
+BGS_entries_outside | 20 | outside("BGS215_NGC", ("J1",))[1]
+VL5_entries_outside | 0 | outside("VL5_R25", ("J1",))[1]
+# --- phase 5: self-examination
+recount_S_J3 | 0.407 | R["recount"]["S"]["gamma"]["J3"]
+recount_Scom_J3 | 0.089 | R["recount"]["S in comoving distance"]["gamma"]["C3"]
+recount_H_J3 | 0.067 | R["recount"]["H"]["gamma"]["C3"]
+randoms_S_J2 | 0.087 | R["s_on_randoms"]["gamma"]["weighted dl"]["J2"][0]
+randoms_S_J3 | 0.338 | R["s_on_randoms"]["gamma"]["weighted dl"]["J3"][0]
+randoms_Scom_J3 | 0.011 | R["s_on_randoms"]["gamma"]["weighted com"]["C3"][0]
+beyond300 | 0.378 | R["reach"]["beyond_300"]["300-360"]["data"]
+beyond300_b | 0.427 | R["reach"]["beyond_300"]["300-360"]["b"][1]
+beyond300_lo | 0.272 | R["reach"]["beyond_300"]["300-360"]["b"][0]
+beyond300_hi | 0.557 | R["reach"]["beyond_300"]["300-360"]["b"][2]
+H1_J3_no_clustering | 0.80 | rec("LRG_NGC", "a", "S", "J3")/R["data_slb"]["LRG"]["even"]["slope"]["J3"]
+H1_J2_no_clustering | 0.32 | rec("LRG_NGC", "a", "S", "J2")/R["data_slb"]["LRG"]["even"]["slope"]["J2"]
+var_combinations | 156 | R["vary"]["combinations"]
+var_outside | 18 | len(R["vary"]["outside"])
+var_family_mocks | 0.16 | R["vary"]["family"]["mocks_with_as_many"]
+var_family_median | 9 | R["vary"]["family"]["mocks_median"]
+var_largest_excess | 0.026 | R["vary"]["family"]["largest_excess"]
+z0508_S_J3 | 0.302 | var("z 0.5-0.8", "S", "J3")
+z0508_S_J3_mock | 0.277 | var("z 0.5-0.8", "S", "J3", "mocks")[1]
+z0608_S_J3 | 0.105 | var("z 0.6-0.8", "S", "J3")
+z0608_S_J3_mock | 0.111 | var("z 0.6-0.8", "S", "J3", "mocks")[1]
+z0608_S_J3_lo | 0.071 | var("z 0.6-0.8", "S", "J3", "mocks")[0]
+z0608_S_J3_hi | 0.149 | var("z 0.6-0.8", "S", "J3", "mocks")[2]
+z0407_S_J3 | 0.439 | var("z 0.4-0.7", "S", "J3")
+z0407_S_J3_mock | 0.346 | var("z 0.4-0.7", "S", "J3", "mocks")[1]
+z0407_S_J3_hi | 0.421 | var("z 0.4-0.7", "S", "J3", "mocks")[2]
+south_S_J3 | 0.605 | var("southern cap strip", "S", "J3")
+south_S_J3_mock | 0.538 | var("southern cap strip", "S", "J3", "mocks")[1]
+south_H_C3 | 0.072 | var("southern cap strip", "H", "C3")
+north2_S_J3 | 0.356 | var("strip Dec 30-40", "S", "J3")
+north2_S_J3_mock | 0.404 | var("strip Dec 30-40", "S", "J3", "mocks")[1]
+H_C3_all_laws_min | 0.067 | min(var("distance "+k, "H", "C3") for k in ("om15", "om50", "eds", "hub"))
+H_C3_all_laws_max | 0.069 | max(var("distance "+k, "H", "C3") for k in ("om15", "om50", "eds", "hub"))
+hub_Sc_C3 | 0.220 | var("distance hub", "Sc", "C3")
+hub_Sc_C3_mock | 0.191 | var("distance hub", "Sc", "C3", "mocks")[1]
+eds_Sc_C3 | 0.054 | var("distance eds", "Sc", "C3")
+H_C3_regions_min | 0.055 | min(R["vary"]["variations"][n]["H"]["C3"]["data"] for n in R["vary"]["variations"])
+H_C3_regions_max | 0.074 | max(R["vary"]["variations"][n]["H"]["C3"]["data"] for n in R["vary"]["variations"])
+fixed_z0508_J3 | 0.086 | R["fixed_centres_ranges"]["z 0.5-0.8"]["J3"]["fixed"]
+fixed_z0608_J3 | 0.092 | R["fixed_centres_ranges"]["z 0.6-0.8"]["J3"]["fixed"]
+fixed_z0407_J3 | 0.072 | R["fixed_centres_ranges"]["z 0.4-0.7"]["J3"]["fixed"]
+fixed_south_J3 | 0.376 | R["fixed_centres_ranges"]["southern cap strip"]["J3"]["fixed"]
+spread_100 | 0.425 | R["vary"]["spread"]["over spheres"]["100"]["data"]
+spread_100_mock | 0.446 | R["vary"]["spread"]["over spheres"]["100"]["mocks"][1]
+spread_200 | 0.252 | R["vary"]["spread"]["over spheres"]["200"]["data"]
+spread_200_mock | 0.245 | R["vary"]["spread"]["over spheres"]["200"]["mocks"][1]
+pieces_100 | 0.045 | R["vary"]["spread"]["over eight pieces"]["100"]["data"]
+pieces_100_mock | 0.059 | R["vary"]["spread"]["over eight pieces"]["100"]["mocks"][1]
+pieces_300 | 0.081 | R["vary"]["spread"]["over eight pieces"]["300"]["data"]
+pieces_300_mock | 0.072 | R["vary"]["spread"]["over eight pieces"]["300"]["mocks"][1]
+L150_K3 | 0.31 | reach("L150", "gamma", "LRG2", "K3")[1]
+L250_K3 | 0.48 | reach("L250", "gamma", "LRG2", "K3")[1]
+L400_K3 | 0.60 | reach("L400", "gamma", "LRG2", "K3")[1]
+L_all_seen | 1.00 | min(reach(c, "seen", "K3") for c in ("L150", "L250", "L400"))
+f05_seen | 0.66 | reach("f05", "seen_K3_or_K4")
+f10_seen | 0.97 | reach("f10", "seen_K3_or_K4")
+f20_seen | 0.98 | reach("f20", "seen_K3_or_K4")
+f05_adj | 0.71 | reach("f05 adjusted", "seen_or_impossible")
+f10_adj | 1.00 | reach("f10 adjusted", "seen_or_impossible")
+f10_I2 | 0.21 | reach("f10", "excess_0_1")
+f20_I2 | 0.76 | reach("f20", "excess_0_1")
+f40_I2 | 0.98 | reach("f40", "excess_0_1")
+f05_as_low | 0.00 | reach("f05", "as_low_as_data_K3")
+b_as_low | 0.39 | reach("homogeneous (b)", "as_low_as_data_K3")
+b_as_low_K4 | 0.04 | reach("homogeneous (b)", "as_low_as_data_K4")
+f05_shift_K3 | 0.015 | reach("f05", "gamma", "LRG2", "K3")[1]-reach("homogeneous (b)", "gamma", "LRG2", "K3")[1]
+f10_called_hom | 0.04 | max(reach("f10", "called_homogeneous_below_160").values())
+f10_K3 | 0.124 | reach("f10", "gamma", "LRG2", "K3")[1]
+beyond_100_360 | 0.326 | R["reach"]["beyond_300"]["100-360"]["data"]
+beyond_100_360_b | 0.328 | R["reach"]["beyond_300"]["100-360"]["b"][1]
+spread_50 | 0.636 | R["vary"]["spread"]["over spheres"]["50"]["data"]
+spread_50_mock | 0.785 | R["vary"]["spread"]["over spheres"]["50"]["mocks"][1]
+# --- phase 6: added for the paper
+N_LRG | 244366 | R["exchange_data/LRG_NGC"]["N"]
+C1_hi | 37.4 | R["exchange_data/LRG_NGC"]["intervals"]["com"]["C1"][1]
+C2_lo | 37.2 | R["exchange_data/LRG_NGC"]["intervals"]["com"]["C2"][0]
+C2_hi | 74.3 | R["exchange_data/LRG_NGC"]["intervals"]["com"]["C2"][1]
+C3_lo | 72.3 | R["exchange_data/LRG_NGC"]["intervals"]["com"]["C3"][0]
+C3_hi | 108.5 | R["exchange_data/LRG_NGC"]["intervals"]["com"]["C3"][1]
+regional_exact | 11 | sum(a == b for k in ("VL2", "VL3", "VL4", "VL5") for a, b in zip(R["sample_identification3"]["v1.2 dL Mpc "+k]["found"][1:], R["sample_identification3"]["v1.2 dL Mpc "+k]["paper"][1:]))
+com_excess_min | 1.28 | min(R["sample_identification3"]["v1.2 dC Mpc "+k]["found"][0]/R["sample_identification3"]["v1.2 dC Mpc "+k]["paper"][0] for k in ("VL2", "VL3", "VL4", "VL5"))
+com_excess_max | 1.78 | max(R["sample_identification3"]["v1.2 dC Mpc "+k]["found"][0]/R["sample_identification3"]["v1.2 dC Mpc "+k]["paper"][0] for k in ("VL2", "VL3", "VL4", "VL5"))
+decade_LRG | 0.777 | R["data_slb"]["LRG"]["even"]["slope"]["decade"]
+fig_J2 | 0.257 | R["data_slb"]["LRG"]["check"]["figure_slope"]["J2"]
+fig_J3 | 0.414 | R["data_slb"]["LRG"]["check"]["figure_slope"]["J3"]
+Scom_J3_b | 0.067 | mock("LRG_NGC", "J3", "com/full/V", "b")
+Scom_J3_b_lo | 0.039 | mock("LRG_NGC", "J3", "com/full/V", "b", 0)
+Scom_J3_a | 0.003 | mock("LRG_NGC", "J3", "com/full/V", "a")
+Scom_J2_b | 0.196 | mock("LRG_NGC", "J2", "com/full/V", "b")
+S_J2_b | 0.273 | mock("LRG_NGC", "J2", "dl/full/V", "b")
+S_uCOM_J3_hi | 0.140 | mock("LRG_NGC", "J3", "dl/full/uCOM", "b", 2)
+H_J3_b_lo | 0.057 | mock("LRG_NGC", "J3", H0, "b", 0)
+H_J3_b_hi | 0.077 | mock("LRG_NGC", "J3", H0, "b", 2)
+H_J3_err | 0.006 | jk("LRG_NGC", "J3", H0)
+Scom_J3_err | 0.015 | jk("LRG_NGC", "J3", "com/full/V")
+S_J2_err | 0.009 | jk("LRG_NGC", "J2", "dl/full/V")
+effect_complete | 0.001 | abs(step("LRG_NGC", "J3", "5 completeness", "S")-data("LRG_NGC", "J3", "dl/full/V"))
+effect_weights | 0.016 | abs(step("LRG_NGC", "J3", "6 weights", "S")-data("LRG_NGC", "J3", "dl/full/V"))
+effect_distance | 0.33 | abs(step("LRG_NGC", "J3", "1 distance", "S")-data("LRG_NGC", "J3", "dl/full/V"))
+all3_S_J3 | 0.063 | step("LRG_NGC", "J3", "1+2+3 (all major)", "S")
+all3_H_J3 | 0.400 | step("LRG_NGC", "J3", "1+2+3 (all major)", "H")
+H_dl_J3 | 0.063 | step("LRG_NGC", "J3", "1 distance", "H")
+H_full_J3 | 0.085 | step("LRG_NGC", "J3", "2 boundary", "H")
+H_vol_J3 | 0.269 | step("LRG_NGC", "J3", "3 volume/random count as H does it", "H")
+H_vol_J2 | 0.315 | step("LRG_NGC", "J2", "3 volume/random count as H does it", "H")
+S_nz_J2 | 0.193 | step("LRG_NGC", "J2", "3 volume/random count as H does it", "S")
+diff_J2 | 0.066 | data("LRG_NGC", "J2", "dl/full/V")-data("LRG_NGC", "J2", H0)
+step3_J2_from_H_mocks | 0.05 | step("LRG_NGC", "J2", "3 volume/random count as H does it", "H", "mock_share")
+step3_J2_from_S | 0.78 | step("LRG_NGC", "J2", "3 volume/random count as H does it", "S", "share")
+step3_J2_from_H | 0.37 | step("LRG_NGC", "J2", "3 volume/random count as H does it", "H", "share")
+spheres_300 | 102 | R["exchange_data/LRG_NGC"]["volume_over_sphere"]["dl"][26]
+jk_ratio_J3 | 1.25 | X["calibration"]["LRG_NGC_b dl/full/V/1/out/plain J3"]["ratio"]
+jk_ratio_H | 0.84 | X["calibration"]["LRG_NGC_b com/any/nz/WF/in/wt C3"]["ratio"]
+H2_ci_lo | 0.82 | R["h2_fractal_side"]["counts"]["c_FRs"]["ci95"][0]
+H2_ci_hi | 0.96 | R["h2_fractal_side"]["counts"]["c_FRs"]["ci95"][1]
+H2_K3_lo | 0.024 | X["rules"]["H2"]["mock_b"][0]
+I2_LRG1_K4 | 0.029 | X["rules"]["I2"]["entries"][1]["data"]
+I2_LRG2_K4 | 0.030 | X["rules"]["I2"]["entries"][3]["data"]
+f10_K4 | 0.088 | reach("f10", "gamma", "LRG2", "K4")[1]
+b_K3 | 0.059 | reach("homogeneous (b)", "gamma", "LRG2", "K3")[1]
+randoms_Scom_J2 | -0.005 | R["s_on_randoms"]["gamma"]["weighted com"]["C2"][0]
+vary_excess_share | 0.23 | R["vary"]["family"]["mocks_with_as_large_an_excess"]
+fixed_uni_moving_J2 | 0.092 | R["fixed_centres"]["uniform"]["moving"]["gamma"]["J2"]
+max_entry_excess | 0.024 | max(v["data"]-v["mocks"]["LRG_NGC_b"][2] for v in X["table"]["LRG_NGC"].values())
+fixed_decl3040_J3 | 0.164 | R["fixed_centres_ranges"]["strip Dec 30-40"]["J3"]["fixed"]
+centres_first | 207911 | R["fixed_centres"]["data"]["moving"]["centres"][0]
+centres_50 | 198948 | R["fixed_centres"]["data"]["moving"]["centres"][1]
+hub_H_C3 | 0.067 | var("distance hub", "H", "C3")
+z0407_excess | 0.018 | var("z 0.4-0.7", "S", "J3")-var("z 0.4-0.7", "S", "J3", "mocks")[2]
+entries_outside_small | 14 | outside("LRG_NGC", ("J1",))[1]
+var_above | 10 | sum(e["data"] > e["mocks"][2] for n in R["vary"]["variations"].values() for m in n.values() for e in m.values())
+var_below | 8 | sum(e["data"] < e["mocks"][0] for n in R["vary"]["variations"].values() for m in n.values() for e in m.values())
+var_north_entries | 145 | R["vary"]["family"]["entries"]
+var_north_outside | 16 | R["vary"]["family"]["outside"]
+# --- revision after the first review
+cutoff_LRG_com_h_how | 155.3 | R["largest_spheres"]["comoving"]["0.3152"]["radius_Mpc_h"]
+cutoff_LRG_com_h_again | 156.4 | R["largest_spheres"]["comoving"]["0.3"]["radius_Mpc_h"]
+cutoff_LRG_dL_again | 402.3 | R["largest_spheres"]["luminosity"]["radius_Mpc"]
+sphere_L_z | 0.747 | R["largest_spheres"]["luminosity"]["centre_z"]
+sphere_C_z | 0.720 | R["largest_spheres"]["comoving"]["0.3"]["centre_z"]
+sphere_L_across | 161 | R["largest_spheres"]["image"]["0.3"]["across"]
+sphere_L_far | 102 | R["largest_spheres"]["image"]["0.3"]["away_from_us"]
+sphere_L_near | 108 | R["largest_spheres"]["image"]["0.3"]["towards_us"]
+sphere_L_volume | 140 | R["largest_spheres"]["image"]["0.3"]["equal_volume_radius"]
+zbar_J2 | 0.642 | R["exchange_data/LRG_NGC"]["zbar"]["J2"]
+zbar_J3 | 0.678 | R["exchange_data/LRG_NGC"]["zbar"]["J3"]
+factor_J2 | 0.372 | R["exchange_data/LRG_NGC"]["factor"]["J2"]
+factor_J3 | 0.362 | R["exchange_data/LRG_NGC"]["factor"]["J3"]
+half_odd_miss | 100 | max(abs(a-b) for a, b in zip(R["lrg_half"]["found"]["v1.2 odd rows"], R["lrg_half"]["paper"]))
+half_even_dev | 1.9 | 100*max(abs(a/b-1) for r, a, b in zip(R["data_slb"]["LRG"]["r"], R["data_slb"]["LRG"]["even"]["n"], R["data_slb"]["LRG"]["fig_n"]) if 1.5 <= r <= 20)
+half_random_dev | 48 | 100*max(a/b-1 for r, a, b in zip(R["data_slb"]["LRG"]["r"], R["data_slb"]["LRG"]["random"]["n_mean"], R["data_slb"]["LRG"]["fig_n"]) if 1.5 <= r <= 20)
+anyV_dl_a | 0.244 | mock("LRG_NGC", "J3", "dl/any/V", "a")
+anyV_com_a | 0.203 | mock("LRG_NGC", "J3", "com/any/V", "a")
+anyL_J3 | 0.060 | data("LRG_NGC", "J3", "dl/any/uDL")
+fullL_J3 | 0.408 | data("LRG_NGC", "J3", "dl/full/uDL")
+fullL_a | 0.318 | mock("LRG_NGC", "J3", "dl/full/uDL", "a")
+other_ten_max | 0.027 | sorted(mock("LRG_NGC", "J3", f"{s}/{b}/{n}", "a") for s in ("dl", "com") for b in ("full", "any") for n in ("V", "uDL", "uCOM", "nz") if (s, n) != ("com", "uDL"))[9]
+f10_adj_impossible | 39 | 100*reach("f10 adjusted", "impossible")
+f10_adj_rest | 61 | 100-100*reach("f10 adjusted", "impossible")
+f10_old_k | 97 | R["reach_check"]["old_fields_old_thresholds"]["f10"]["noticed"]
+f10_old_lo | 0.91 | R["reach_check"]["old_fields_old_thresholds"]["f10"]["ci95"][0]
+f10_old_hi | 0.99 | R["reach_check"]["old_fields_old_thresholds"]["f10"]["ci95"][1]
+f05_old_k | 66 | R["reach_check"]["old_fields_old_thresholds"]["f05"]["noticed"]
+VL_dev | 2.4 | 100*max(abs(a/b-1) for q in ("VL2", "VL3", "VL4", "VL5") for r, a, b, c in zip(*(R["data_slb"]["samples"][q][k] for k in ("r", "n", "fig_n", "centres"))) if c > 1000 and r >= 1 and b)
+f10_new_k | 97 | R["reach_check"]["new_fields_old_thresholds"]["f10"]["noticed"]
+f10_new_lo | 0.91 | R["reach_check"]["new_fields_old_thresholds"]["f10"]["ci95"][0]
+f10_new_hi | 0.99 | R["reach_check"]["new_fields_old_thresholds"]["f10"]["ci95"][1]
+f05_new_k | 73 | R["reach_check"]["new_fields_old_thresholds"]["f05"]["noticed"]
+f00_new_k | 0 | R["reach_check"]["new_fields_old_thresholds"]["f00"]["noticed"]
+f00_new_lo | 0.00 | R["reach_check"]["new_fields_old_thresholds"]["f00"]["ci95"][0]
+f00_new_hi | 0.04 | R["reach_check"]["new_fields_old_thresholds"]["f00"]["ci95"][1]
+missed_n | 15 | len(R["reach_check"]["missed_10_percent_and_more"])
+missed_all_one_sided | 1 | all(m["smaller_below_threshold_in_both_intervals"] for m in R["reach_check"]["missed_10_percent_and_more"])
+missed_min | 0.25 | min(m["larger_K3"] for m in R["reach_check"]["missed_10_percent_and_more"])

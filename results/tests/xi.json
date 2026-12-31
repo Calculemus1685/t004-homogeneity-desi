@@ -1,0 +1,28 @@
+{
+ "part": "xi",
+ "seconds": 1.8,
+ "passed": true,
+ "checks": [
+  {
+   "test": "T(k -> 0)",
+   "got": 0.9999990624999393,
+   "exact": 1.0,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "test": "acoustic peak of r^2 xi (Mpc/h) near the source's sound-horizon fit",
+   "got": 100.75,
+   "exact": 101.03665835186214,
+   "tol": 5,
+   "ok": true
+  },
+  {
+   "test": "xibar(100) by direct integration",
+   "got": 0.008962237088674064,
+   "exact": 0.008962237114624464,
+   "tol": 1e-05,
+   "ok": true
+  }
+ ]
+}
